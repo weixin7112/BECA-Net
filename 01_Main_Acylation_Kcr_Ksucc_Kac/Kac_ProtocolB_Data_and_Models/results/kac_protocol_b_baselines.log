@@ -1,0 +1,526 @@
+[{"stream_name":"stderr","time":7.509160064,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.509218622,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.519399291,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.519430225,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.519435874,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.519439369,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.132619327,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.132664659,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.132670261,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.132674883,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":17.361482174,"data":"Python: 3.13.16 | PyTorch: 2.11.0+cu130 | GPUs: 2\n"}
+,{"stream_name":"stdout","time":32.082882916,"data":"Dependencies OK.\n"}
+,{"stream_name":"stdout","time":32.270902276,"data":"Extracted exact Protocol B train (4,407) + test (1,092) and scripts.\n"}
+,{"stream_name":"stderr","time":33.267494077,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":33.267536329,"data":"\n"}
+,{"stream_name":"stderr","time":33.267541593,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":63.241932549,"data":"Downloaded ESM-2 650M \u0026 ProtT5-XL cleanly.\n"}
+,{"stream_name":"stdout","time":77.190970423,"data":"Launching Dual-GPU parallel run: GPU0=(MDDeep-Ace, TransPTM, DeepPTMPred) | GPU1=(Original KAT-Net)\n"}
+,{"stream_name":"stdout","time":77.404535924,"data":"Launching Dual-GPU parallel run: GPU0=(MDDeep-Ace, TransPTM, DeepPTMPred) | GPU1=(Original KAT-Net)\n"}
+,{"stream_name":"stdout","time":85.330732313,"data":"[ProtT5-XL] Extracting per-residue embeddings for 4407 sequences...\n"}
+,{"stream_name":"stdout","time":85.389920116,"data":"\n"}
+,{"stream_name":"stdout","time":85.389944756,"data":"[GPU1] Original KAT-Net (Protocol B: 4,407 -\u003e 1,092)\n"}
+,{"stream_name":"stdout","time":85.533163764,"data":"[ProtT5-XL] Extracting per-residue embeddings for 4407 sequences...\n"}
+,{"stream_name":"stdout","time":85.533194878,"data":"\n"}
+,{"stream_name":"stdout","time":85.533200896,"data":"[GPU1] Original KAT-Net (Protocol B: 4,407 -\u003e 1,092)\n"}
+,{"stream_name":"stdout","time":85.942159931,"data":"\n"}
+,{"stream_name":"stdout","time":86.040412523,"data":"Loading weights:   0%|          | 0/196 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":86.149924106,"data":"Loading weights:   8%|▊         | 16/196 [00:00\u003c00:01, 151.58it/s]\n"}
+,{"stream_name":"stdout","time":86.155728397,"data":"\n"}
+,{"stream_name":"stdout","time":86.155823435,"data":"Loading weights:   0%|          | 0/196 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":86.265213347,"data":"Loading weights:  29%|██▊       | 56/196 [00:00\u003c00:00, 279.89it/s]\n"}
+,{"stream_name":"stdout","time":86.353449173,"data":"Loading weights:   8%|▊         | 16/196 [00:00\u003c00:01, 151.58it/s]\n"}
+,{"stream_name":"stdout","time":86.353531162,"data":"Loading weights:  29%|██▊       | 56/196 [00:00\u003c00:00, 279.89it/s]\n"}
+,{"stream_name":"stdout","time":86.378260116,"data":"Loading weights:  49%|████▉     | 96/196 [00:00\u003c00:00, 307.80it/s]\n"}
+,{"stream_name":"stdout","time":86.478929072,"data":"Loading weights:  65%|██████▌   | 128/196 [00:00\u003c00:00, 300.60it/s]\n"}
+,{"stream_name":"stdout","time":86.507906024,"data":"Loading weights:  86%|████████▌ | 168/196 [00:00\u003c00:00, 330.60it/s]\n"}
+,{"stream_name":"stdout","time":86.507990196,"data":"Loading weights: 100%|██████████| 196/196 [00:00\u003c00:00, 340.38it/s]\n"}
+,{"stream_name":"stdout","time":86.581028514,"data":"Loading weights:  49%|████▉     | 96/196 [00:00\u003c00:00, 307.80it/s]\n"}
+,{"stream_name":"stdout","time":86.581057297,"data":"Loading weights:  65%|██████▌   | 128/196 [00:00\u003c00:00, 300.60it/s]\n"}
+,{"stream_name":"stdout","time":86.581062786,"data":"Loading weights:  86%|████████▌ | 168/196 [00:00\u003c00:00, 330.60it/s]\n"}
+,{"stream_name":"stdout","time":86.581067691,"data":"Loading weights: 100%|██████████| 196/196 [00:00\u003c00:00, 340.38it/s]\n"}
+,{"stream_name":"stdout","time":88.26921006,"data":"\n"}
+,{"stream_name":"stdout","time":88.391134582,"data":"Loading weights:   0%|          | 0/534 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":88.417166536,"data":"Loading weights:   3%|▎         | 16/534 [00:00\u003c00:03, 132.79it/s]\n"}
+,{"stream_name":"stdout","time":88.417190319,"data":"Loading weights: 100%|██████████| 534/534 [00:00\u003c00:00, 3642.66it/s]\n"}
+,{"stream_name":"stdout","time":88.471623152,"data":"\n"}
+,{"stream_name":"stdout","time":88.47164552,"data":"Loading weights:   0%|          | 0/534 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":88.47165066,"data":"Loading weights:   3%|▎         | 16/534 [00:00\u003c00:03, 132.79it/s]\n"}
+,{"stream_name":"stdout","time":88.471655318,"data":"Loading weights: 100%|██████████| 534/534 [00:00\u003c00:00, 3642.66it/s]\n"}
+,{"stream_name":"stdout","time":88.477129537,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: /tmp/hf_cache/hub/models--facebook--esm2_t33_650M_UR50D/snapshots/08e4846e537177426273712802403f7ba8261b6c\n"}
+,{"stream_name":"stdout","time":88.477360172,"data":"Key                       | Status     | \n"}
+,{"stream_name":"stdout","time":88.477372934,"data":"--------------------------+------------+-\n"}
+,{"stream_name":"stdout","time":88.477377533,"data":"lm_head.dense.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":88.47738203,"data":"lm_head.layer_norm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":88.47738579,"data":"lm_head.layer_norm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":88.477390054,"data":"lm_head.bias              | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":88.477393728,"data":"lm_head.dense.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":88.477397978,"data":"pooler.dense.weight       | MISSING    | \n"}
+,{"stream_name":"stdout","time":88.477401929,"data":"pooler.dense.bias         | MISSING    | \n"}
+,{"stream_name":"stdout","time":88.477417932,"data":"\n"}
+,{"stream_name":"stdout","time":88.477421424,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":88.47742479,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":88.477428831,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":88.679483951,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: /tmp/hf_cache/hub/models--facebook--esm2_t33_650M_UR50D/snapshots/08e4846e537177426273712802403f7ba8261b6c\n"}
+,{"stream_name":"stdout","time":88.679519294,"data":"Key                       | Status     | \n"}
+,{"stream_name":"stdout","time":88.679524114,"data":"--------------------------+------------+-\n"}
+,{"stream_name":"stdout","time":88.679527471,"data":"lm_head.dense.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":88.679530737,"data":"lm_head.layer_norm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":88.679534281,"data":"lm_head.layer_norm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":88.679537488,"data":"lm_head.bias              | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":88.679540911,"data":"lm_head.dense.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":88.679544444,"data":"pooler.dense.weight       | MISSING    | \n"}
+,{"stream_name":"stdout","time":88.679548397,"data":"pooler.dense.bias         | MISSING    | \n"}
+,{"stream_name":"stdout","time":88.679552872,"data":"\n"}
+,{"stream_name":"stdout","time":88.67955674,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":88.67956014,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":88.679564236,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":122.133042991,"data":"  [KAT-Net] Fold 1 Ep 01 | Loss=0.0905 | Val MCC=0.2493 AUC=0.7178 AP=0.3260 *BEST*\n"}
+,{"stream_name":"stdout","time":122.347920523,"data":"  [KAT-Net] Fold 1 Ep 01 | Loss=0.0905 | Val MCC=0.2493 AUC=0.7178 AP=0.3260 *BEST*\n"}
+,{"stream_name":"stdout","time":124.444957824,"data":"[ProtT5-XL] Done: shape=(4407, 61, 1024)\n"}
+,{"stream_name":"stdout","time":124.446316159,"data":"[ProtT5-XL] Extracting per-residue embeddings for 1092 sequences...\n"}
+,{"stream_name":"stdout","time":124.527357513,"data":"\n"}
+,{"stream_name":"stdout","time":124.640991064,"data":"Loading weights:   0%|          | 0/196 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":124.661459958,"data":"[ProtT5-XL] Done: shape=(4407, 61, 1024)\n"}
+,{"stream_name":"stdout","time":124.661505035,"data":"[ProtT5-XL] Extracting per-residue embeddings for 1092 sequences...\n"}
+,{"stream_name":"stdout","time":124.661513852,"data":"\n"}
+,{"stream_name":"stdout","time":124.661520389,"data":"Loading weights:   0%|          | 0/196 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":124.746285437,"data":"Loading weights:   8%|▊         | 16/196 [00:00\u003c00:01, 144.83it/s]\n"}
+,{"stream_name":"stdout","time":124.849977984,"data":"Loading weights:  20%|██        | 40/196 [00:00\u003c00:00, 195.29it/s]\n"}
+,{"stream_name":"stdout","time":124.955443482,"data":"Loading weights:   8%|▊         | 16/196 [00:00\u003c00:01, 144.83it/s]\n"}
+,{"stream_name":"stdout","time":124.955489946,"data":"Loading weights:  20%|██        | 40/196 [00:00\u003c00:00, 195.29it/s]\n"}
+,{"stream_name":"stdout","time":124.965683447,"data":"Loading weights:  41%|████      | 80/196 [00:00\u003c00:00, 277.54it/s]\n"}
+,{"stream_name":"stdout","time":125.090377118,"data":"Loading weights:  57%|█████▋    | 112/196 [00:00\u003c00:00, 275.84it/s]\n"}
+,{"stream_name":"stdout","time":125.168621481,"data":"Loading weights:  78%|███████▊  | 152/196 [00:00\u003c00:00, 293.54it/s]\n"}
+,{"stream_name":"stdout","time":125.168659452,"data":"Loading weights: 100%|██████████| 196/196 [00:00\u003c00:00, 306.30it/s]\n"}
+,{"stream_name":"stdout","time":125.172815115,"data":"Loading weights:  41%|████      | 80/196 [00:00\u003c00:00, 277.54it/s]\n"}
+,{"stream_name":"stdout","time":125.172840007,"data":"Loading weights:  57%|█████▋    | 112/196 [00:00\u003c00:00, 275.84it/s]\n"}
+,{"stream_name":"stdout","time":125.172845206,"data":"Loading weights:  78%|███████▊  | 152/196 [00:00\u003c00:00, 293.54it/s]\n"}
+,{"stream_name":"stdout","time":125.172849447,"data":"Loading weights: 100%|██████████| 196/196 [00:00\u003c00:00, 306.30it/s]\n"}
+,{"stream_name":"stdout","time":135.204474595,"data":"[ProtT5-XL] Done: shape=(1092, 61, 1024)\n"}
+,{"stream_name":"stdout","time":135.205779985,"data":"[ESM-2 650M] Extracting center-K 1280-dim embeddings for 4407 sequences...\n"}
+,{"stream_name":"stdout","time":135.365947203,"data":"\n"}
+,{"stream_name":"stdout","time":135.406978738,"data":"[ProtT5-XL] Done: shape=(1092, 61, 1024)\n"}
+,{"stream_name":"stdout","time":135.407011521,"data":"[ESM-2 650M] Extracting center-K 1280-dim embeddings for 4407 sequences...\n"}
+,{"stream_name":"stdout","time":135.407016631,"data":"\n"}
+,{"stream_name":"stdout","time":135.493501519,"data":"Loading weights:   0%|          | 0/534 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":135.521455454,"data":"Loading weights:   3%|▎         | 16/534 [00:00\u003c00:04, 125.68it/s]\n"}
+,{"stream_name":"stdout","time":135.521481442,"data":"Loading weights: 100%|██████████| 534/534 [00:00\u003c00:00, 3436.80it/s]\n"}
+,{"stream_name":"stdout","time":135.548621385,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: /tmp/hf_cache/hub/models--facebook--esm2_t33_650M_UR50D/snapshots/08e4846e537177426273712802403f7ba8261b6c\n"}
+,{"stream_name":"stdout","time":135.548645269,"data":"Key                       | Status     | \n"}
+,{"stream_name":"stdout","time":135.548650222,"data":"--------------------------+------------+-\n"}
+,{"stream_name":"stdout","time":135.548653613,"data":"lm_head.layer_norm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":135.548657085,"data":"lm_head.dense.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":135.548660656,"data":"lm_head.dense.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":135.548664263,"data":"lm_head.bias              | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":135.548667669,"data":"lm_head.layer_norm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":135.548671203,"data":"pooler.dense.bias         | MISSING    | \n"}
+,{"stream_name":"stdout","time":135.548674745,"data":"pooler.dense.weight       | MISSING    | \n"}
+,{"stream_name":"stdout","time":135.548678101,"data":"\n"}
+,{"stream_name":"stdout","time":135.548681491,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":135.548684871,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":135.548688704,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":135.696991174,"data":"Loading weights:   0%|          | 0/534 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":135.697019015,"data":"Loading weights:   3%|▎         | 16/534 [00:00\u003c00:04, 125.68it/s]\n"}
+,{"stream_name":"stdout","time":135.697023944,"data":"Loading weights: 100%|██████████| 534/534 [00:00\u003c00:00, 3436.80it/s]\n"}
+,{"stream_name":"stdout","time":135.697027912,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: /tmp/hf_cache/hub/models--facebook--esm2_t33_650M_UR50D/snapshots/08e4846e537177426273712802403f7ba8261b6c\n"}
+,{"stream_name":"stdout","time":135.697031976,"data":"Key                       | Status     | \n"}
+,{"stream_name":"stdout","time":135.697035364,"data":"--------------------------+------------+-\n"}
+,{"stream_name":"stdout","time":135.697038596,"data":"lm_head.layer_norm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":135.697041824,"data":"lm_head.dense.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":135.697045069,"data":"lm_head.dense.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":135.697048411,"data":"lm_head.bias              | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":135.697051657,"data":"lm_head.layer_norm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":135.697054868,"data":"pooler.dense.bias         | MISSING    | \n"}
+,{"stream_name":"stdout","time":135.697058181,"data":"pooler.dense.weight       | MISSING    | \n"}
+,{"stream_name":"stdout","time":135.697061496,"data":"\n"}
+,{"stream_name":"stdout","time":135.697064611,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":135.697067839,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":135.697071404,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":153.95683492,"data":"  [KAT-Net] Fold 1 Ep 02 | Loss=0.0782 | Val MCC=0.3434 AUC=0.7609 AP=0.4148 *BEST*\n"}
+,{"stream_name":"stdout","time":154.170099099,"data":"  [KAT-Net] Fold 1 Ep 02 | Loss=0.0782 | Val MCC=0.3434 AUC=0.7609 AP=0.4148 *BEST*\n"}
+,{"stream_name":"stdout","time":166.266987384,"data":"[ESM-2 650M] Done: shape=(4407, 1280)\n"}
+,{"stream_name":"stdout","time":166.268114424,"data":"[ESM-2 650M] Extracting center-K 1280-dim embeddings for 1092 sequences...\n"}
+,{"stream_name":"stdout","time":166.428749458,"data":"\n"}
+,{"stream_name":"stdout","time":166.469757781,"data":"[ESM-2 650M] Done: shape=(4407, 1280)\n"}
+,{"stream_name":"stdout","time":166.469785187,"data":"[ESM-2 650M] Extracting center-K 1280-dim embeddings for 1092 sequences...\n"}
+,{"stream_name":"stdout","time":166.469791549,"data":"\n"}
+,{"stream_name":"stdout","time":166.549899606,"data":"Loading weights:   0%|          | 0/534 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":166.579394929,"data":"Loading weights:   3%|▎         | 16/534 [00:00\u003c00:03, 132.15it/s]\n"}
+,{"stream_name":"stdout","time":166.579421409,"data":"Loading weights: 100%|██████████| 534/534 [00:00\u003c00:00, 3545.86it/s]\n"}
+,{"stream_name":"stdout","time":166.601212591,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: /tmp/hf_cache/hub/models--facebook--esm2_t33_650M_UR50D/snapshots/08e4846e537177426273712802403f7ba8261b6c\n"}
+,{"stream_name":"stdout","time":166.601246008,"data":"Key                       | Status     | \n"}
+,{"stream_name":"stdout","time":166.601252659,"data":"--------------------------+------------+-\n"}
+,{"stream_name":"stdout","time":166.601279841,"data":"lm_head.layer_norm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":166.601284393,"data":"lm_head.dense.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":166.601287955,"data":"lm_head.dense.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":166.601291396,"data":"lm_head.bias              | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":166.601294795,"data":"lm_head.layer_norm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":166.601298056,"data":"pooler.dense.bias         | MISSING    | \n"}
+,{"stream_name":"stdout","time":166.601301119,"data":"pooler.dense.weight       | MISSING    | \n"}
+,{"stream_name":"stdout","time":166.601304263,"data":"\n"}
+,{"stream_name":"stdout","time":166.601307523,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":166.601311137,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":166.601315145,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":166.753101608,"data":"Loading weights:   0%|          | 0/534 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":166.753133681,"data":"Loading weights:   3%|▎         | 16/534 [00:00\u003c00:03, 132.15it/s]\n"}
+,{"stream_name":"stdout","time":166.753138775,"data":"Loading weights: 100%|██████████| 534/534 [00:00\u003c00:00, 3545.86it/s]\n"}
+,{"stream_name":"stdout","time":166.753142642,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: /tmp/hf_cache/hub/models--facebook--esm2_t33_650M_UR50D/snapshots/08e4846e537177426273712802403f7ba8261b6c\n"}
+,{"stream_name":"stdout","time":166.753146577,"data":"Key                       | Status     | \n"}
+,{"stream_name":"stdout","time":166.753149851,"data":"--------------------------+------------+-\n"}
+,{"stream_name":"stdout","time":166.753153089,"data":"lm_head.layer_norm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":166.753156305,"data":"lm_head.dense.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":166.753159605,"data":"lm_head.dense.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":166.753163182,"data":"lm_head.bias              | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":166.753166438,"data":"lm_head.layer_norm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":166.753169757,"data":"pooler.dense.bias         | MISSING    | \n"}
+,{"stream_name":"stdout","time":166.753173027,"data":"pooler.dense.weight       | MISSING    | \n"}
+,{"stream_name":"stdout","time":166.75317629,"data":"\n"}
+,{"stream_name":"stdout","time":166.753179375,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":166.753182577,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":166.753186175,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":175.12780083,"data":"[ESM-2 650M] Done: shape=(1092, 1280)\n"}
+,{"stream_name":"stdout","time":175.127848705,"data":"\n"}
+,{"stream_name":"stdout","time":175.127854319,"data":"[GPU0|1/3] MDDeep-Ace (Protocol B: 4,407 -\u003e 1,092)\n"}
+,{"stream_name":"stdout","time":175.329963499,"data":"[ESM-2 650M] Done: shape=(1092, 1280)\n"}
+,{"stream_name":"stdout","time":175.330020029,"data":"\n"}
+,{"stream_name":"stdout","time":175.330040574,"data":"[GPU0|1/3] MDDeep-Ace (Protocol B: 4,407 -\u003e 1,092)\n"}
+,{"stream_name":"stdout","time":183.954812607,"data":"  [MDDeep-Ace] Fold 1 best Val (AUC+AP)/2=0.5928\n"}
+,{"stream_name":"stdout","time":184.160890023,"data":"  [MDDeep-Ace] Fold 1 best Val (AUC+AP)/2=0.5928\n"}
+,{"stream_name":"stdout","time":188.231131044,"data":"  [MDDeep-Ace] Fold 2 best Val (AUC+AP)/2=0.6409\n"}
+,{"stream_name":"stdout","time":188.440193184,"data":"  [MDDeep-Ace] Fold 2 best Val (AUC+AP)/2=0.6409\n"}
+,{"stream_name":"stdout","time":192.750391992,"data":"  [MDDeep-Ace] Fold 3 best Val (AUC+AP)/2=0.6574\n"}
+,{"stream_name":"stdout","time":192.952799206,"data":"  [MDDeep-Ace] Fold 3 best Val (AUC+AP)/2=0.6574\n"}
+,{"stream_name":"stdout","time":196.625412361,"data":"  [MDDeep-Ace] Fold 4 best Val (AUC+AP)/2=0.5972\n"}
+,{"stream_name":"stdout","time":196.828237556,"data":"  [MDDeep-Ace] Fold 4 best Val (AUC+AP)/2=0.5972\n"}
+,{"stream_name":"stdout","time":200.91008597,"data":"  [MDDeep-Ace] Fold 5 best Val (AUC+AP)/2=0.5815\n"}
+,{"stream_name":"stdout","time":201.112737961,"data":"  [MDDeep-Ace] Fold 5 best Val (AUC+AP)/2=0.5815\n"}
+,{"stream_name":"stdout","time":203.505410127,"data":"  [MDDeep-Ace] DONE (28.4s) | TEST ACC=0.8507 MCC=0.4097 AUROC=0.7969 AUPRC=0.4652\n"}
+,{"stream_name":"stdout","time":203.506796672,"data":"\n"}
+,{"stream_name":"stdout","time":203.506822399,"data":"[GPU0|2/3] TransPTM (Protocol B: 4,407 -\u003e 1,092)\n"}
+,{"stream_name":"stdout","time":203.708114135,"data":"  [MDDeep-Ace] DONE (28.4s) | TEST ACC=0.8507 MCC=0.4097 AUROC=0.7969 AUPRC=0.4652\n"}
+,{"stream_name":"stdout","time":203.708148529,"data":"\n"}
+,{"stream_name":"stdout","time":203.708196299,"data":"[GPU0|2/3] TransPTM (Protocol B: 4,407 -\u003e 1,092)\n"}
+,{"stream_name":"stdout","time":220.651107377,"data":"  [KAT-Net] Fold 1 Ep 04 | Loss=0.0643 | Val MCC=0.3582 AUC=0.7740 AP=0.3964 *BEST*\n"}
+,{"stream_name":"stdout","time":220.865675194,"data":"  [KAT-Net] Fold 1 Ep 04 | Loss=0.0643 | Val MCC=0.3582 AUC=0.7740 AP=0.3964 *BEST*\n"}
+,{"stream_name":"stdout","time":236.39339699,"data":"  [TransPTM] Fold 1 best Val (AUC+AP)/2=0.5309\n"}
+,{"stream_name":"stdout","time":236.596165206,"data":"  [TransPTM] Fold 1 best Val (AUC+AP)/2=0.5309\n"}
+,{"stream_name":"stdout","time":254.365103714,"data":"  [TransPTM] Fold 2 best Val (AUC+AP)/2=0.6128\n"}
+,{"stream_name":"stdout","time":254.57974606,"data":"  [TransPTM] Fold 2 best Val (AUC+AP)/2=0.6128\n"}
+,{"stream_name":"stdout","time":256.845354266,"data":"  [KAT-Net] Fold 1 Ep 05 | Loss=0.0532 | Val MCC=0.4014 AUC=0.8022 AP=0.4370 *BEST*\n"}
+,{"stream_name":"stdout","time":257.048678211,"data":"  [KAT-Net] Fold 1 Ep 05 | Loss=0.0532 | Val MCC=0.4014 AUC=0.8022 AP=0.4370 *BEST*\n"}
+,{"stream_name":"stdout","time":279.506377376,"data":"  [TransPTM] Fold 3 best Val (AUC+AP)/2=0.6149\n"}
+,{"stream_name":"stdout","time":279.709082464,"data":"  [TransPTM] Fold 3 best Val (AUC+AP)/2=0.6149\n"}
+,{"stream_name":"stdout","time":301.224473896,"data":"  [TransPTM] Fold 4 best Val (AUC+AP)/2=0.5965\n"}
+,{"stream_name":"stdout","time":301.439557643,"data":"  [TransPTM] Fold 4 best Val (AUC+AP)/2=0.5965\n"}
+,{"stream_name":"stdout","time":321.447208528,"data":"  [TransPTM] Fold 5 best Val (AUC+AP)/2=0.6008\n"}
+,{"stream_name":"stdout","time":321.650301616,"data":"  [TransPTM] Fold 5 best Val (AUC+AP)/2=0.6008\n"}
+,{"stream_name":"stdout","time":324.468575041,"data":"  [TransPTM] DONE (121.0s) | TEST ACC=0.8755 MCC=0.4206 AUROC=0.7845 AUPRC=0.4440\n"}
+,{"stream_name":"stdout","time":324.471360938,"data":"\n"}
+,{"stream_name":"stdout","time":324.471382078,"data":"[GPU0|3/3] DeepPTMPred (Protocol B: 4,407 -\u003e 1,092)\n"}
+,{"stream_name":"stdout","time":324.670963218,"data":"  [TransPTM] DONE (121.0s) | TEST ACC=0.8755 MCC=0.4206 AUROC=0.7845 AUPRC=0.4440\n"}
+,{"stream_name":"stdout","time":324.670994167,"data":"\n"}
+,{"stream_name":"stdout","time":324.670999486,"data":"[GPU0|3/3] DeepPTMPred (Protocol B: 4,407 -\u003e 1,092)\n"}
+,{"stream_name":"stdout","time":327.25627787,"data":"  [KAT-Net] Fold 1 Ep 07 | Loss=0.0367 | Val MCC=0.4196 AUC=0.7991 AP=0.4630 *BEST*\n"}
+,{"stream_name":"stdout","time":327.458625896,"data":"  [KAT-Net] Fold 1 Ep 07 | Loss=0.0367 | Val MCC=0.4196 AUC=0.7991 AP=0.4630 *BEST*\n"}
+,{"stream_name":"stdout","time":356.146384571,"data":"  [DeepPTMPred] Fold 1 best Val (AUC+AP)/2=0.5095\n"}
+,{"stream_name":"stdout","time":356.360775526,"data":"  [DeepPTMPred] Fold 1 best Val (AUC+AP)/2=0.5095\n"}
+,{"stream_name":"stdout","time":388.415395524,"data":"  [DeepPTMPred] Fold 2 best Val (AUC+AP)/2=0.6038\n"}
+,{"stream_name":"stdout","time":388.624761079,"data":"  [DeepPTMPred] Fold 2 best Val (AUC+AP)/2=0.6038\n"}
+,{"stream_name":"stdout","time":423.521342776,"data":"  [KAT-Net] Fold 1 Ep 10 | Loss=0.0510 | Val MCC=0.1382 AUC=0.6139 AP=0.2099\n"}
+,{"stream_name":"stdout","time":423.731631616,"data":"  [KAT-Net] Fold 1 Ep 10 | Loss=0.0510 | Val MCC=0.1382 AUC=0.6139 AP=0.2099\n"}
+,{"stream_name":"stdout","time":434.042710167,"data":"  [DeepPTMPred] Fold 3 best Val (AUC+AP)/2=0.5997\n"}
+,{"stream_name":"stdout","time":434.244851841,"data":"  [DeepPTMPred] Fold 3 best Val (AUC+AP)/2=0.5997\n"}
+,{"stream_name":"stdout","time":462.925594655,"data":"  [DeepPTMPred] Fold 4 best Val (AUC+AP)/2=0.5732\n"}
+,{"stream_name":"stdout","time":463.140035766,"data":"  [DeepPTMPred] Fold 4 best Val (AUC+AP)/2=0.5732\n"}
+,{"stream_name":"stdout","time":490.221494659,"data":"  [DeepPTMPred] Fold 5 best Val (AUC+AP)/2=0.5737\n"}
+,{"stream_name":"stdout","time":490.424182131,"data":"  [DeepPTMPred] Fold 5 best Val (AUC+AP)/2=0.5737\n"}
+,{"stream_name":"stdout","time":492.633429587,"data":"  [DeepPTMPred] DONE (168.2s) | TEST ACC=0.8571 MCC=0.3410 AUROC=0.7850 AUPRC=0.4368\n"}
+,{"stream_name":"stdout","time":492.836455773,"data":"  [DeepPTMPred] DONE (168.2s) | TEST ACC=0.8571 MCC=0.3410 AUROC=0.7850 AUPRC=0.4368\n"}
+,{"stream_name":"stdout","time":582.582637146,"data":"  [KAT-Net] Fold 1 Ep 15 | Loss=0.0109 | Val MCC=0.2812 AUC=0.7273 AP=0.3727\n"}
+,{"stream_name":"stdout","time":582.793042246,"data":"  [KAT-Net] Fold 1 Ep 15 | Loss=0.0109 | Val MCC=0.2812 AUC=0.7273 AP=0.3727\n"}
+,{"stream_name":"stdout","time":708.06507838,"data":"  [KAT-Net] Fold 1 Ep 19 | Loss=-0.0240 | Val MCC=0.4158 AUC=0.8022 AP=0.4591\n"}
+,{"stream_name":"stdout","time":708.065124948,"data":"  [KAT-Net] Fold 1 early stop at ep 19 (best=7, 10.3m)\n"}
+,{"stream_name":"stdout","time":708.274417481,"data":"  [KAT-Net] Fold 1 Ep 19 | Loss=-0.0240 | Val MCC=0.4158 AUC=0.8022 AP=0.4591\n"}
+,{"stream_name":"stdout","time":708.274442967,"data":"  [KAT-Net] Fold 1 early stop at ep 19 (best=7, 10.3m)\n"}
+,{"stream_name":"stdout","time":714.600053434,"data":"\n"}
+,{"stream_name":"stdout","time":714.718407972,"data":"Loading weights:   0%|          | 0/534 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":714.736653902,"data":"Loading weights:   3%|▎         | 16/534 [00:00\u003c00:03, 136.40it/s]\n"}
+,{"stream_name":"stdout","time":714.736675582,"data":"Loading weights: 100%|██████████| 534/534 [00:00\u003c00:00, 3938.59it/s]\n"}
+,{"stream_name":"stdout","time":714.758117167,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: /tmp/hf_cache/hub/models--facebook--esm2_t33_650M_UR50D/snapshots/08e4846e537177426273712802403f7ba8261b6c\n"}
+,{"stream_name":"stdout","time":714.75816872,"data":"Key                       | Status     | \n"}
+,{"stream_name":"stdout","time":714.75817497,"data":"--------------------------+------------+-\n"}
+,{"stream_name":"stdout","time":714.758178728,"data":"lm_head.dense.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":714.758182451,"data":"lm_head.layer_norm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":714.758186288,"data":"lm_head.layer_norm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":714.758189555,"data":"lm_head.bias              | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":714.758192747,"data":"lm_head.dense.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":714.758195975,"data":"pooler.dense.weight       | MISSING    | \n"}
+,{"stream_name":"stdout","time":714.75819923,"data":"pooler.dense.bias         | MISSING    | \n"}
+,{"stream_name":"stdout","time":714.758202707,"data":"\n"}
+,{"stream_name":"stdout","time":714.758205875,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":714.758209215,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":714.75821721,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":714.802824124,"data":"\n"}
+,{"stream_name":"stdout","time":714.802855969,"data":"Loading weights:   0%|          | 0/534 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":714.802861791,"data":"Loading weights:   3%|▎         | 16/534 [00:00\u003c00:03, 136.40it/s]\n"}
+,{"stream_name":"stdout","time":714.802887517,"data":"Loading weights: 100%|██████████| 534/534 [00:00\u003c00:00, 3938.59it/s]\n"}
+,{"stream_name":"stdout","time":714.802896509,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: /tmp/hf_cache/hub/models--facebook--esm2_t33_650M_UR50D/snapshots/08e4846e537177426273712802403f7ba8261b6c\n"}
+,{"stream_name":"stdout","time":714.802901871,"data":"Key                       | Status     | \n"}
+,{"stream_name":"stdout","time":714.802906995,"data":"--------------------------+------------+-\n"}
+,{"stream_name":"stdout","time":714.802912216,"data":"lm_head.dense.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":714.80291703,"data":"lm_head.layer_norm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":714.802921905,"data":"lm_head.layer_norm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":714.802927547,"data":"lm_head.bias              | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":714.802932691,"data":"lm_head.dense.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":714.802937684,"data":"pooler.dense.weight       | MISSING    | \n"}
+,{"stream_name":"stdout","time":714.802942993,"data":"pooler.dense.bias         | MISSING    | \n"}
+,{"stream_name":"stdout","time":714.802948292,"data":"\n"}
+,{"stream_name":"stdout","time":714.802953141,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":714.802958303,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":714.802964077,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":746.84755509,"data":"  [KAT-Net] Fold 2 Ep 01 | Loss=0.0878 | Val MCC=0.3308 AUC=0.7634 AP=0.3967 *BEST*\n"}
+,{"stream_name":"stdout","time":747.056360511,"data":"  [KAT-Net] Fold 2 Ep 01 | Loss=0.0878 | Val MCC=0.3308 AUC=0.7634 AP=0.3967 *BEST*\n"}
+,{"stream_name":"stdout","time":778.747237125,"data":"  [KAT-Net] Fold 2 Ep 02 | Loss=0.0785 | Val MCC=0.4066 AUC=0.8215 AP=0.4698 *BEST*\n"}
+,{"stream_name":"stdout","time":778.960886131,"data":"  [KAT-Net] Fold 2 Ep 02 | Loss=0.0785 | Val MCC=0.4066 AUC=0.8215 AP=0.4698 *BEST*\n"}
+,{"stream_name":"stdout","time":810.369965033,"data":"  [KAT-Net] Fold 2 Ep 03 | Loss=0.0726 | Val MCC=0.4376 AUC=0.8280 AP=0.5001 *BEST*\n"}
+,{"stream_name":"stdout","time":810.578933768,"data":"  [KAT-Net] Fold 2 Ep 03 | Loss=0.0726 | Val MCC=0.4376 AUC=0.8280 AP=0.5001 *BEST*\n"}
+,{"stream_name":"stdout","time":841.887325911,"data":"  [KAT-Net] Fold 2 Ep 04 | Loss=0.0623 | Val MCC=0.4706 AUC=0.8290 AP=0.5050 *BEST*\n"}
+,{"stream_name":"stdout","time":842.099896563,"data":"  [KAT-Net] Fold 2 Ep 04 | Loss=0.0623 | Val MCC=0.4706 AUC=0.8290 AP=0.5050 *BEST*\n"}
+,{"stream_name":"stdout","time":873.268526241,"data":"  [KAT-Net] Fold 2 Ep 05 | Loss=0.0544 | Val MCC=0.3939 AUC=0.8170 AP=0.4790\n"}
+,{"stream_name":"stdout","time":873.47979806,"data":"  [KAT-Net] Fold 2 Ep 05 | Loss=0.0544 | Val MCC=0.3939 AUC=0.8170 AP=0.4790\n"}
+,{"stream_name":"stdout","time":1030.123117974,"data":"  [KAT-Net] Fold 2 Ep 10 | Loss=0.0176 | Val MCC=0.4365 AUC=0.8025 AP=0.5215\n"}
+,{"stream_name":"stdout","time":1030.332988074,"data":"  [KAT-Net] Fold 2 Ep 10 | Loss=0.0176 | Val MCC=0.4365 AUC=0.8025 AP=0.5215\n"}
+,{"stream_name":"stdout","time":1187.118376257,"data":"  [KAT-Net] Fold 2 Ep 15 | Loss=-0.0414 | Val MCC=0.3924 AUC=0.7809 AP=0.4730\n"}
+,{"stream_name":"stdout","time":1187.327833725,"data":"  [KAT-Net] Fold 2 Ep 15 | Loss=-0.0414 | Val MCC=0.3924 AUC=0.7809 AP=0.4730\n"}
+,{"stream_name":"stdout","time":1218.410893839,"data":"  [KAT-Net] Fold 2 Ep 16 | Loss=-0.0471 | Val MCC=0.3915 AUC=0.7729 AP=0.4326\n"}
+,{"stream_name":"stdout","time":1218.410934583,"data":"  [KAT-Net] Fold 2 early stop at ep 16 (best=4, 8.4m)\n"}
+,{"stream_name":"stdout","time":1218.627506087,"data":"  [KAT-Net] Fold 2 Ep 16 | Loss=-0.0471 | Val MCC=0.3915 AUC=0.7729 AP=0.4326\n"}
+,{"stream_name":"stdout","time":1218.627530592,"data":"  [KAT-Net] Fold 2 early stop at ep 16 (best=4, 8.4m)\n"}
+,{"stream_name":"stdout","time":1224.943088026,"data":"\n"}
+,{"stream_name":"stdout","time":1225.062857837,"data":"Loading weights:   0%|          | 0/534 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":1225.081764732,"data":"Loading weights:   3%|▎         | 16/534 [00:00\u003c00:03, 133.62it/s]\n"}
+,{"stream_name":"stdout","time":1225.081786605,"data":"Loading weights: 100%|██████████| 534/534 [00:00\u003c00:00, 3852.54it/s]\n"}
+,{"stream_name":"stdout","time":1225.103768318,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: /tmp/hf_cache/hub/models--facebook--esm2_t33_650M_UR50D/snapshots/08e4846e537177426273712802403f7ba8261b6c\n"}
+,{"stream_name":"stdout","time":1225.103790742,"data":"Key                       | Status     | \n"}
+,{"stream_name":"stdout","time":1225.1037978,"data":"--------------------------+------------+-\n"}
+,{"stream_name":"stdout","time":1225.103803642,"data":"lm_head.dense.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":1225.103808363,"data":"lm_head.layer_norm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":1225.103813054,"data":"lm_head.layer_norm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":1225.103817804,"data":"lm_head.bias              | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":1225.103822062,"data":"lm_head.dense.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":1225.103826205,"data":"pooler.dense.weight       | MISSING    | \n"}
+,{"stream_name":"stdout","time":1225.103830259,"data":"pooler.dense.bias         | MISSING    | \n"}
+,{"stream_name":"stdout","time":1225.103853728,"data":"\n"}
+,{"stream_name":"stdout","time":1225.103856348,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":1225.103858593,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":1225.103861018,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":1225.145617898,"data":"\n"}
+,{"stream_name":"stdout","time":1225.145641046,"data":"Loading weights:   0%|          | 0/534 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":1225.145645543,"data":"Loading weights:   3%|▎         | 16/534 [00:00\u003c00:03, 133.62it/s]\n"}
+,{"stream_name":"stdout","time":1225.145649389,"data":"Loading weights: 100%|██████████| 534/534 [00:00\u003c00:00, 3852.54it/s]\n"}
+,{"stream_name":"stdout","time":1225.145652874,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: /tmp/hf_cache/hub/models--facebook--esm2_t33_650M_UR50D/snapshots/08e4846e537177426273712802403f7ba8261b6c\n"}
+,{"stream_name":"stdout","time":1225.145656767,"data":"Key                       | Status     | \n"}
+,{"stream_name":"stdout","time":1225.145660471,"data":"--------------------------+------------+-\n"}
+,{"stream_name":"stdout","time":1225.145664259,"data":"lm_head.dense.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":1225.145667962,"data":"lm_head.layer_norm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":1225.145671098,"data":"lm_head.layer_norm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":1225.145674372,"data":"lm_head.bias              | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":1225.14567756,"data":"lm_head.dense.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":1225.145680887,"data":"pooler.dense.weight       | MISSING    | \n"}
+,{"stream_name":"stdout","time":1225.14568398,"data":"pooler.dense.bias         | MISSING    | \n"}
+,{"stream_name":"stdout","time":1225.145687491,"data":"\n"}
+,{"stream_name":"stdout","time":1225.145692236,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":1225.145700298,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":1225.145703443,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":1257.185853939,"data":"  [KAT-Net] Fold 3 Ep 01 | Loss=0.0926 | Val MCC=0.2991 AUC=0.7427 AP=0.4292 *BEST*\n"}
+,{"stream_name":"stdout","time":1257.39865526,"data":"  [KAT-Net] Fold 3 Ep 01 | Loss=0.0926 | Val MCC=0.2991 AUC=0.7427 AP=0.4292 *BEST*\n"}
+,{"stream_name":"stdout","time":1289.109534045,"data":"  [KAT-Net] Fold 3 Ep 02 | Loss=0.0831 | Val MCC=0.3475 AUC=0.7770 AP=0.4557 *BEST*\n"}
+,{"stream_name":"stdout","time":1289.321231574,"data":"  [KAT-Net] Fold 3 Ep 02 | Loss=0.0831 | Val MCC=0.3475 AUC=0.7770 AP=0.4557 *BEST*\n"}
+,{"stream_name":"stdout","time":1320.574681217,"data":"  [KAT-Net] Fold 3 Ep 03 | Loss=0.0716 | Val MCC=0.3496 AUC=0.7953 AP=0.4984 *BEST*\n"}
+,{"stream_name":"stdout","time":1320.787228281,"data":"  [KAT-Net] Fold 3 Ep 03 | Loss=0.0716 | Val MCC=0.3496 AUC=0.7953 AP=0.4984 *BEST*\n"}
+,{"stream_name":"stdout","time":1352.098799111,"data":"  [KAT-Net] Fold 3 Ep 04 | Loss=0.0646 | Val MCC=0.4072 AUC=0.8301 AP=0.5279 *BEST*\n"}
+,{"stream_name":"stdout","time":1352.308207099,"data":"  [KAT-Net] Fold 3 Ep 04 | Loss=0.0646 | Val MCC=0.4072 AUC=0.8301 AP=0.5279 *BEST*\n"}
+,{"stream_name":"stdout","time":1383.576664585,"data":"  [KAT-Net] Fold 3 Ep 05 | Loss=0.0571 | Val MCC=0.4578 AUC=0.8148 AP=0.5379 *BEST*\n"}
+,{"stream_name":"stdout","time":1383.78689294,"data":"  [KAT-Net] Fold 3 Ep 05 | Loss=0.0571 | Val MCC=0.4578 AUC=0.8148 AP=0.5379 *BEST*\n"}
+,{"stream_name":"stdout","time":1415.063512352,"data":"  [KAT-Net] Fold 3 Ep 06 | Loss=0.0489 | Val MCC=0.5163 AUC=0.8432 AP=0.6094 *BEST*\n"}
+,{"stream_name":"stdout","time":1415.275410869,"data":"  [KAT-Net] Fold 3 Ep 06 | Loss=0.0489 | Val MCC=0.5163 AUC=0.8432 AP=0.6094 *BEST*\n"}
+,{"stream_name":"stdout","time":1446.835124753,"data":"  [KAT-Net] Fold 3 Ep 07 | Loss=0.0395 | Val MCC=0.5290 AUC=0.8305 AP=0.5936 *BEST*\n"}
+,{"stream_name":"stdout","time":1447.045706968,"data":"  [KAT-Net] Fold 3 Ep 07 | Loss=0.0395 | Val MCC=0.5290 AUC=0.8305 AP=0.5936 *BEST*\n"}
+,{"stream_name":"stdout","time":1541.784286435,"data":"  [KAT-Net] Fold 3 Ep 10 | Loss=0.0158 | Val MCC=0.5470 AUC=0.8479 AP=0.6064 *BEST*\n"}
+,{"stream_name":"stdout","time":1541.9987385,"data":"  [KAT-Net] Fold 3 Ep 10 | Loss=0.0158 | Val MCC=0.5470 AUC=0.8479 AP=0.6064 *BEST*\n"}
+,{"stream_name":"stdout","time":1698.914186052,"data":"  [KAT-Net] Fold 3 Ep 15 | Loss=-0.0286 | Val MCC=0.4813 AUC=0.8166 AP=0.5495\n"}
+,{"stream_name":"stdout","time":1699.123826509,"data":"  [KAT-Net] Fold 3 Ep 15 | Loss=-0.0286 | Val MCC=0.4813 AUC=0.8166 AP=0.5495\n"}
+,{"stream_name":"stdout","time":1855.439916807,"data":"  [KAT-Net] Fold 3 Ep 20 | Loss=-0.0735 | Val MCC=0.4843 AUC=0.8203 AP=0.5259\n"}
+,{"stream_name":"stdout","time":1855.649502385,"data":"  [KAT-Net] Fold 3 Ep 20 | Loss=-0.0735 | Val MCC=0.4843 AUC=0.8203 AP=0.5259\n"}
+,{"stream_name":"stdout","time":1918.036804854,"data":"  [KAT-Net] Fold 3 Ep 22 | Loss=-0.0898 | Val MCC=0.4372 AUC=0.8078 AP=0.5348\n"}
+,{"stream_name":"stdout","time":1918.036846366,"data":"  [KAT-Net] Fold 3 early stop at ep 22 (best=10, 11.6m)\n"}
+,{"stream_name":"stdout","time":1918.253088263,"data":"  [KAT-Net] Fold 3 Ep 22 | Loss=-0.0898 | Val MCC=0.4372 AUC=0.8078 AP=0.5348\n"}
+,{"stream_name":"stdout","time":1918.253115221,"data":"  [KAT-Net] Fold 3 early stop at ep 22 (best=10, 11.6m)\n"}
+,{"stream_name":"stdout","time":1924.567792768,"data":"\n"}
+,{"stream_name":"stdout","time":1924.681300353,"data":"Loading weights:   0%|          | 0/534 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":1924.700176993,"data":"Loading weights:   3%|▎         | 16/534 [00:00\u003c00:03, 141.02it/s]\n"}
+,{"stream_name":"stdout","time":1924.700196755,"data":"Loading weights: 100%|██████████| 534/534 [00:00\u003c00:00, 4037.40it/s]\n"}
+,{"stream_name":"stdout","time":1924.722568448,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: /tmp/hf_cache/hub/models--facebook--esm2_t33_650M_UR50D/snapshots/08e4846e537177426273712802403f7ba8261b6c\n"}
+,{"stream_name":"stdout","time":1924.72258862,"data":"Key                       | Status     | \n"}
+,{"stream_name":"stdout","time":1924.722594507,"data":"--------------------------+------------+-\n"}
+,{"stream_name":"stdout","time":1924.722599502,"data":"lm_head.dense.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":1924.722604395,"data":"lm_head.layer_norm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":1924.722609295,"data":"lm_head.layer_norm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":1924.722618323,"data":"lm_head.bias              | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":1924.722621715,"data":"lm_head.dense.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":1924.722625503,"data":"pooler.dense.weight       | MISSING    | \n"}
+,{"stream_name":"stdout","time":1924.722628805,"data":"pooler.dense.bias         | MISSING    | \n"}
+,{"stream_name":"stdout","time":1924.72264339,"data":"\n"}
+,{"stream_name":"stdout","time":1924.722646139,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":1924.722648913,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":1924.722651764,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":1924.770914789,"data":"\n"}
+,{"stream_name":"stdout","time":1924.770933965,"data":"Loading weights:   0%|          | 0/534 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":1924.770938592,"data":"Loading weights:   3%|▎         | 16/534 [00:00\u003c00:03, 141.02it/s]\n"}
+,{"stream_name":"stdout","time":1924.770945969,"data":"Loading weights: 100%|██████████| 534/534 [00:00\u003c00:00, 4037.40it/s]\n"}
+,{"stream_name":"stdout","time":1924.770948676,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: /tmp/hf_cache/hub/models--facebook--esm2_t33_650M_UR50D/snapshots/08e4846e537177426273712802403f7ba8261b6c\n"}
+,{"stream_name":"stdout","time":1924.770951305,"data":"Key                       | Status     | \n"}
+,{"stream_name":"stdout","time":1924.770953496,"data":"--------------------------+------------+-\n"}
+,{"stream_name":"stdout","time":1924.770955751,"data":"lm_head.dense.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":1924.770957961,"data":"lm_head.layer_norm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":1924.770960177,"data":"lm_head.layer_norm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":1924.770962323,"data":"lm_head.bias              | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":1924.770964886,"data":"lm_head.dense.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":1924.770967868,"data":"pooler.dense.weight       | MISSING    | \n"}
+,{"stream_name":"stdout","time":1924.770981013,"data":"pooler.dense.bias         | MISSING    | \n"}
+,{"stream_name":"stdout","time":1924.770984638,"data":"\n"}
+,{"stream_name":"stdout","time":1924.770988373,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":1924.770992006,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":1924.770996612,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":1956.626385421,"data":"  [KAT-Net] Fold 4 Ep 01 | Loss=0.0855 | Val MCC=0.2749 AUC=0.7267 AP=0.3656 *BEST*\n"}
+,{"stream_name":"stdout","time":1956.835751892,"data":"  [KAT-Net] Fold 4 Ep 01 | Loss=0.0855 | Val MCC=0.2749 AUC=0.7267 AP=0.3656 *BEST*\n"}
+,{"stream_name":"stdout","time":1988.48777321,"data":"  [KAT-Net] Fold 4 Ep 02 | Loss=0.0732 | Val MCC=0.3264 AUC=0.7782 AP=0.4448 *BEST*\n"}
+,{"stream_name":"stdout","time":1988.698550128,"data":"  [KAT-Net] Fold 4 Ep 02 | Loss=0.0732 | Val MCC=0.3264 AUC=0.7782 AP=0.4448 *BEST*\n"}
+,{"stream_name":"stdout","time":2020.002265637,"data":"  [KAT-Net] Fold 4 Ep 03 | Loss=0.0625 | Val MCC=0.3772 AUC=0.8003 AP=0.4608 *BEST*\n"}
+,{"stream_name":"stdout","time":2020.215161013,"data":"  [KAT-Net] Fold 4 Ep 03 | Loss=0.0625 | Val MCC=0.3772 AUC=0.8003 AP=0.4608 *BEST*\n"}
+,{"stream_name":"stdout","time":2082.98361568,"data":"  [KAT-Net] Fold 4 Ep 05 | Loss=0.0477 | Val MCC=0.4008 AUC=0.7899 AP=0.4885 *BEST*\n"}
+,{"stream_name":"stdout","time":2083.194109919,"data":"  [KAT-Net] Fold 4 Ep 05 | Loss=0.0477 | Val MCC=0.4008 AUC=0.7899 AP=0.4885 *BEST*\n"}
+,{"stream_name":"stdout","time":2177.305843824,"data":"  [KAT-Net] Fold 4 Ep 08 | Loss=0.0183 | Val MCC=0.4229 AUC=0.7779 AP=0.4874 *BEST*\n"}
+,{"stream_name":"stdout","time":2177.516938021,"data":"  [KAT-Net] Fold 4 Ep 08 | Loss=0.0183 | Val MCC=0.4229 AUC=0.7779 AP=0.4874 *BEST*\n"}
+,{"stream_name":"stdout","time":2240.150176433,"data":"  [KAT-Net] Fold 4 Ep 10 | Loss=-0.0016 | Val MCC=0.3817 AUC=0.7412 AP=0.4437\n"}
+,{"stream_name":"stdout","time":2240.361951927,"data":"  [KAT-Net] Fold 4 Ep 10 | Loss=-0.0016 | Val MCC=0.3817 AUC=0.7412 AP=0.4437\n"}
+,{"stream_name":"stdout","time":2397.206130759,"data":"  [KAT-Net] Fold 4 Ep 15 | Loss=-0.0476 | Val MCC=0.3892 AUC=0.7359 AP=0.4363\n"}
+,{"stream_name":"stdout","time":2397.416613098,"data":"  [KAT-Net] Fold 4 Ep 15 | Loss=-0.0476 | Val MCC=0.3892 AUC=0.7359 AP=0.4363\n"}
+,{"stream_name":"stdout","time":2553.788572881,"data":"  [KAT-Net] Fold 4 Ep 20 | Loss=-0.0893 | Val MCC=0.3602 AUC=0.7243 AP=0.4175\n"}
+,{"stream_name":"stdout","time":2553.788625027,"data":"  [KAT-Net] Fold 4 early stop at ep 20 (best=8, 10.5m)\n"}
+,{"stream_name":"stdout","time":2553.998432452,"data":"  [KAT-Net] Fold 4 Ep 20 | Loss=-0.0893 | Val MCC=0.3602 AUC=0.7243 AP=0.4175\n"}
+,{"stream_name":"stdout","time":2553.998461514,"data":"  [KAT-Net] Fold 4 early stop at ep 20 (best=8, 10.5m)\n"}
+,{"stream_name":"stdout","time":2560.320302903,"data":"\n"}
+,{"stream_name":"stdout","time":2560.435371956,"data":"Loading weights:   0%|          | 0/534 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":2560.45396044,"data":"Loading weights:   3%|▎         | 16/534 [00:00\u003c00:03, 138.76it/s]\n"}
+,{"stream_name":"stdout","time":2560.453978306,"data":"Loading weights: 100%|██████████| 534/534 [00:00\u003c00:00, 3988.33it/s]\n"}
+,{"stream_name":"stdout","time":2560.475616487,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: /tmp/hf_cache/hub/models--facebook--esm2_t33_650M_UR50D/snapshots/08e4846e537177426273712802403f7ba8261b6c\n"}
+,{"stream_name":"stdout","time":2560.475639727,"data":"Key                       | Status     | \n"}
+,{"stream_name":"stdout","time":2560.475644658,"data":"--------------------------+------------+-\n"}
+,{"stream_name":"stdout","time":2560.475650203,"data":"lm_head.dense.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":2560.475654921,"data":"lm_head.layer_norm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":2560.475659725,"data":"lm_head.layer_norm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":2560.475664302,"data":"lm_head.bias              | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":2560.475668702,"data":"lm_head.dense.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":2560.47567288,"data":"pooler.dense.weight       | MISSING    | \n"}
+,{"stream_name":"stdout","time":2560.47567782,"data":"pooler.dense.bias         | MISSING    | \n"}
+,{"stream_name":"stdout","time":2560.475682787,"data":"\n"}
+,{"stream_name":"stdout","time":2560.475687503,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":2560.475692492,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":2560.475697213,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":2560.522263942,"data":"\n"}
+,{"stream_name":"stdout","time":2560.522290777,"data":"Loading weights:   0%|          | 0/534 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":2560.522297114,"data":"Loading weights:   3%|▎         | 16/534 [00:00\u003c00:03, 138.76it/s]\n"}
+,{"stream_name":"stdout","time":2560.522318326,"data":"Loading weights: 100%|██████████| 534/534 [00:00\u003c00:00, 3988.33it/s]\n"}
+,{"stream_name":"stdout","time":2560.522323828,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: /tmp/hf_cache/hub/models--facebook--esm2_t33_650M_UR50D/snapshots/08e4846e537177426273712802403f7ba8261b6c\n"}
+,{"stream_name":"stdout","time":2560.522328795,"data":"Key                       | Status     | \n"}
+,{"stream_name":"stdout","time":2560.522332748,"data":"--------------------------+------------+-\n"}
+,{"stream_name":"stdout","time":2560.522337695,"data":"lm_head.dense.weight      | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":2560.522347848,"data":"lm_head.layer_norm.bias   | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":2560.522364367,"data":"lm_head.layer_norm.weight | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":2560.522368437,"data":"lm_head.bias              | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":2560.522372297,"data":"lm_head.dense.bias        | UNEXPECTED | \n"}
+,{"stream_name":"stdout","time":2560.522376273,"data":"pooler.dense.weight       | MISSING    | \n"}
+,{"stream_name":"stdout","time":2560.522380559,"data":"pooler.dense.bias         | MISSING    | \n"}
+,{"stream_name":"stdout","time":2560.522384548,"data":"\n"}
+,{"stream_name":"stdout","time":2560.52238859,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":2560.522392835,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":2560.522397123,"data":"- MISSING:\tthose params were newly initialized because missing from the checkpoint. Consider training on your downstream task.\n"}
+,{"stream_name":"stdout","time":2592.662487322,"data":"  [KAT-Net] Fold 5 Ep 01 | Loss=0.0879 | Val MCC=0.3479 AUC=0.7632 AP=0.4325 *BEST*\n"}
+,{"stream_name":"stdout","time":2592.875693314,"data":"  [KAT-Net] Fold 5 Ep 01 | Loss=0.0879 | Val MCC=0.3479 AUC=0.7632 AP=0.4325 *BEST*\n"}
+,{"stream_name":"stdout","time":2624.580081251,"data":"  [KAT-Net] Fold 5 Ep 02 | Loss=0.0758 | Val MCC=0.3514 AUC=0.7590 AP=0.4338 *BEST*\n"}
+,{"stream_name":"stdout","time":2624.790943919,"data":"  [KAT-Net] Fold 5 Ep 02 | Loss=0.0758 | Val MCC=0.3514 AUC=0.7590 AP=0.4338 *BEST*\n"}
+,{"stream_name":"stdout","time":2718.861105653,"data":"  [KAT-Net] Fold 5 Ep 05 | Loss=0.0523 | Val MCC=0.3650 AUC=0.7831 AP=0.4636 *BEST*\n"}
+,{"stream_name":"stdout","time":2719.071493462,"data":"  [KAT-Net] Fold 5 Ep 05 | Loss=0.0523 | Val MCC=0.3650 AUC=0.7831 AP=0.4636 *BEST*\n"}
+,{"stream_name":"stdout","time":2781.806136038,"data":"  [KAT-Net] Fold 5 Ep 07 | Loss=0.0346 | Val MCC=0.3823 AUC=0.7790 AP=0.4630 *BEST*\n"}
+,{"stream_name":"stdout","time":2782.017899152,"data":"  [KAT-Net] Fold 5 Ep 07 | Loss=0.0346 | Val MCC=0.3823 AUC=0.7790 AP=0.4630 *BEST*\n"}
+,{"stream_name":"stdout","time":2875.878371736,"data":"  [KAT-Net] Fold 5 Ep 10 | Loss=0.0043 | Val MCC=0.3730 AUC=0.7302 AP=0.4262\n"}
+,{"stream_name":"stdout","time":2876.090195118,"data":"  [KAT-Net] Fold 5 Ep 10 | Loss=0.0043 | Val MCC=0.3730 AUC=0.7302 AP=0.4262\n"}
+,{"stream_name":"stdout","time":2938.90865723,"data":"  [KAT-Net] Fold 5 Ep 12 | Loss=-0.0155 | Val MCC=0.4033 AUC=0.7448 AP=0.4119 *BEST*\n"}
+,{"stream_name":"stdout","time":2939.120926385,"data":"  [KAT-Net] Fold 5 Ep 12 | Loss=-0.0155 | Val MCC=0.4033 AUC=0.7448 AP=0.4119 *BEST*\n"}
+,{"stream_name":"stdout","time":3033.032457313,"data":"  [KAT-Net] Fold 5 Ep 15 | Loss=-0.0461 | Val MCC=0.3611 AUC=0.7410 AP=0.4151\n"}
+,{"stream_name":"stdout","time":3033.243101357,"data":"  [KAT-Net] Fold 5 Ep 15 | Loss=-0.0461 | Val MCC=0.3611 AUC=0.7410 AP=0.4151\n"}
+,{"stream_name":"stdout","time":3189.435718394,"data":"  [KAT-Net] Fold 5 Ep 20 | Loss=-0.0879 | Val MCC=0.3514 AUC=0.7481 AP=0.4031\n"}
+,{"stream_name":"stdout","time":3189.648197865,"data":"  [KAT-Net] Fold 5 Ep 20 | Loss=-0.0879 | Val MCC=0.3514 AUC=0.7481 AP=0.4031\n"}
+,{"stream_name":"stdout","time":3252.163144323,"data":"  [KAT-Net] Fold 5 Ep 22 | Loss=-0.0987 | Val MCC=0.4062 AUC=0.7406 AP=0.3722 *BEST*\n"}
+,{"stream_name":"stdout","time":3252.373781523,"data":"  [KAT-Net] Fold 5 Ep 22 | Loss=-0.0987 | Val MCC=0.4062 AUC=0.7406 AP=0.3722 *BEST*\n"}
+,{"stream_name":"stdout","time":3314.959083341,"data":"  [KAT-Net] Fold 5 Ep 24 | Loss=-0.1068 | Val MCC=0.4133 AUC=0.7347 AP=0.4157 *BEST*\n"}
+,{"stream_name":"stdout","time":3315.170674838,"data":"  [KAT-Net] Fold 5 Ep 24 | Loss=-0.1068 | Val MCC=0.4133 AUC=0.7347 AP=0.4157 *BEST*\n"}
+,{"stream_name":"stdout","time":3346.429137813,"data":"  [KAT-Net] Fold 5 Ep 25 | Loss=-0.1128 | Val MCC=0.4129 AUC=0.7240 AP=0.3975\n"}
+,{"stream_name":"stdout","time":3346.64219844,"data":"  [KAT-Net] Fold 5 Ep 25 | Loss=-0.1128 | Val MCC=0.4129 AUC=0.7240 AP=0.3975\n"}
+,{"stream_name":"stdout","time":3502.747770895,"data":"  [KAT-Net] Fold 5 Ep 30 | Loss=-0.1454 | Val MCC=0.3688 AUC=0.7220 AP=0.4063\n"}
+,{"stream_name":"stdout","time":3502.960206342,"data":"  [KAT-Net] Fold 5 Ep 30 | Loss=-0.1454 | Val MCC=0.3688 AUC=0.7220 AP=0.4063\n"}
+,{"stream_name":"stdout","time":3659.473398186,"data":"  [KAT-Net] Fold 5 Ep 35 | Loss=-0.1726 | Val MCC=0.3414 AUC=0.7107 AP=0.4017\n"}
+,{"stream_name":"stdout","time":3659.685422214,"data":"  [KAT-Net] Fold 5 Ep 35 | Loss=-0.1726 | Val MCC=0.3414 AUC=0.7107 AP=0.4017\n"}
+,{"stream_name":"stdout","time":3690.88062437,"data":"  [KAT-Net] Fold 5 Ep 36 | Loss=-0.1786 | Val MCC=0.3592 AUC=0.7089 AP=0.3915\n"}
+,{"stream_name":"stdout","time":3690.880668429,"data":"  [KAT-Net] Fold 5 early stop at ep 36 (best=24, 18.8m)\n"}
+,{"stream_name":"stdout","time":3691.099279015,"data":"  [KAT-Net] Fold 5 Ep 36 | Loss=-0.1786 | Val MCC=0.3592 AUC=0.7089 AP=0.3915\n"}
+,{"stream_name":"stdout","time":3691.099305425,"data":"  [KAT-Net] Fold 5 early stop at ep 36 (best=24, 18.8m)\n"}
+,{"stream_name":"stdout","time":3708.291120113,"data":"  [KAT-Net] DONE (60.4m) | TEST ACC=0.8782 MCC=0.4556 AUROC=0.8378 AUPRC=0.5717\n"}
+,{"stream_name":"stdout","time":3708.493671606,"data":"  [KAT-Net] DONE (60.4m) | TEST ACC=0.8782 MCC=0.4556 AUROC=0.8378 AUPRC=0.5717\n"}
+,{"stream_name":"stdout","time":3709.647831033,"data":"\n"}
+,{"stream_name":"stdout","time":3709.64785855,"data":"================ PROTOCOL B (4,407 -\u003e 1,092, 0 LEAKAGE) OOF ================\n"}
+,{"stream_name":"stdout","time":3709.663092316,"data":"              Model      ACC      MCC    AUROC    AUPRC       F1  TP  FP   TN  FN\n"}
+,{"stream_name":"stdout","time":3709.66311724,"data":"         MDDeep-Ace 0.823463 0.332451 0.781046 0.419815 0.435414 300 436 3329 342\n"}
+,{"stream_name":"stdout","time":3709.663123131,"data":"           TransPTM 0.845246 0.334377 0.704659 0.340437 0.421053 248 288 3477 394\n"}
+,{"stream_name":"stdout","time":3709.663128428,"data":"        DeepPTMPred 0.836624 0.306981 0.728826 0.389052 0.400000 240 318 3447 402\n"}
+,{"stream_name":"stdout","time":3709.663132938,"data":"     KAT-Net (Orig) 0.867030 0.437976 0.744468 0.448847 0.513289 309 253 3512 333\n"}
+,{"stream_name":"stdout","time":3709.663137141,"data":"KAT-Net++ V9 (Ours) 0.863900 0.423000 0.827900 0.508600 0.500000 300 258 3507 342\n"}
+,{"stream_name":"stdout","time":3709.663141336,"data":"\n"}
+,{"stream_name":"stdout","time":3709.663151053,"data":"================ PROTOCOL B (4,407 -\u003e 1,092, 0 LEAKAGE) TEST ================\n"}
+,{"stream_name":"stdout","time":3709.666057294,"data":"              Model      ACC      MCC    AUROC    AUPRC       F1  TP  FP  TN  FN\n"}
+,{"stream_name":"stdout","time":3709.666102124,"data":"         MDDeep-Ace 0.850733 0.409720 0.796893 0.465206 0.495356  80  93 849  70\n"}
+,{"stream_name":"stdout","time":3709.666107593,"data":"           TransPTM 0.875458 0.420574 0.784466 0.444027 0.484848  64  50 892  86\n"}
+,{"stream_name":"stdout","time":3709.666111117,"data":"        DeepPTMPred 0.857143 0.340972 0.785018 0.436799 0.417910  56  62 880  94\n"}
+,{"stream_name":"stdout","time":3709.666115344,"data":"     KAT-Net (Orig) 0.878205 0.455631 0.837820 0.571745 0.523297  73  56 886  77\n"}
+,{"stream_name":"stdout","time":3709.666119181,"data":"KAT-Net++ V9 (Ours) 0.877300 0.476400 0.843700 0.534800 0.547300  81  65 877  69\n"}
+,{"stream_name":"stdout","time":3709.666123482,"data":"\n"}
+,{"stream_name":"stdout","time":3709.66612744,"data":"ALL DONE in 60.5 min!\n"}
+,{"stream_name":"stdout","time":3709.850442658,"data":"\n"}
+,{"stream_name":"stdout","time":3709.850477101,"data":"================ PROTOCOL B (4,407 -\u003e 1,092, 0 LEAKAGE) OOF ================\n"}
+,{"stream_name":"stdout","time":3709.850482622,"data":"              Model      ACC      MCC    AUROC    AUPRC       F1  TP  FP   TN  FN\n"}
+,{"stream_name":"stdout","time":3709.850486415,"data":"         MDDeep-Ace 0.823463 0.332451 0.781046 0.419815 0.435414 300 436 3329 342\n"}
+,{"stream_name":"stdout","time":3709.850490056,"data":"           TransPTM 0.845246 0.334377 0.704659 0.340437 0.421053 248 288 3477 394\n"}
+,{"stream_name":"stdout","time":3709.850493635,"data":"        DeepPTMPred 0.836624 0.306981 0.728826 0.389052 0.400000 240 318 3447 402\n"}
+,{"stream_name":"stdout","time":3709.850497187,"data":"     KAT-Net (Orig) 0.867030 0.437976 0.744468 0.448847 0.513289 309 253 3512 333\n"}
+,{"stream_name":"stdout","time":3709.850500974,"data":"KAT-Net++ V9 (Ours) 0.863900 0.423000 0.827900 0.508600 0.500000 300 258 3507 342\n"}
+,{"stream_name":"stdout","time":3709.850511113,"data":"\n"}
+,{"stream_name":"stdout","time":3709.850513683,"data":"================ PROTOCOL B (4,407 -\u003e 1,092, 0 LEAKAGE) TEST ================\n"}
+,{"stream_name":"stdout","time":3709.85051615,"data":"              Model      ACC      MCC    AUROC    AUPRC       F1  TP  FP  TN  FN\n"}
+,{"stream_name":"stdout","time":3709.850518911,"data":"         MDDeep-Ace 0.850733 0.409720 0.796893 0.465206 0.495356  80  93 849  70\n"}
+,{"stream_name":"stdout","time":3709.850521285,"data":"           TransPTM 0.875458 0.420574 0.784466 0.444027 0.484848  64  50 892  86\n"}
+,{"stream_name":"stdout","time":3709.850523845,"data":"        DeepPTMPred 0.857143 0.340972 0.785018 0.436799 0.417910  56  62 880  94\n"}
+,{"stream_name":"stdout","time":3709.850526193,"data":"     KAT-Net (Orig) 0.878205 0.455631 0.837820 0.571745 0.523297  73  56 886  77\n"}
+,{"stream_name":"stdout","time":3709.850528601,"data":"KAT-Net++ V9 (Ours) 0.877300 0.476400 0.843700 0.534800 0.547300  81  65 877  69\n"}
+,{"stream_name":"stdout","time":3709.850530985,"data":"\n"}
+,{"stream_name":"stdout","time":3709.850533305,"data":"ALL DONE in 60.5 min!\n"}
+,{"stream_name":"stderr","time":3714.067786994,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3714.067818283,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3714.233514552,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3714.233540131,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3715.039320509,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":3715.13978971,"data":"[NbConvertApp] Writing 604286 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":3717.657243227,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3718.207613064,"data":"[NbConvertApp] Writing 980716 bytes to __results__.html\n"}
+]

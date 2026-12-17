@@ -1,0 +1,54 @@
+{
+  "version": "KAT-Net++ V9.1 (BENCHMARK Protocol) Full-Protein Context Audit",
+  "mode": "benchmark",
+  "unified_rows": 24991,
+  "merged_kac_into_ks": 221,
+  "unified_labels": {
+    "Kcr_Label": {
+      "pos": 6803,
+      "neg": 5381
+    },
+    "Ksucc_Label": {
+      "pos": 4576,
+      "neg": 4374
+    },
+    "Kac_Label": {
+      "pos": 642,
+      "neg": 3765
+    }
+  },
+  "kac_protocol_a": {
+    "total": 300,
+    "pos": 58,
+    "neg": 242
+  },
+  "test_labels": {
+    "Kcr_Label": {
+      "pos": 2989,
+      "neg": 2989
+    },
+    "Ksucc_Label": {
+      "pos": 253,
+      "neg": 2973
+    },
+    "Kac_Label": {
+      "pos": 150,
+      "neg": 942
+    }
+  },
+  "full_protein_coverage": {
+    "dev_Kac_full_matched": "4404/4407",
+    "test_Kac_full_matched": "1091/1092",
+    "dev_Ksucc_full_matched": "5895/8950",
+    "test_Ksucc_full_matched": "2249/3226",
+    "uniprot_seqs_cached": 1898
+  },
+  "zero_split_test_in_train_verified": true,
+  "zero_test_overlap_verified": false,
+  "file_sha256": {
+    "development_main.csv": "0af3a96480fcadca07acf9dbffc8afbd48dbe0d234f81f82ec0c6cbd771ad566",
+    "kac_protocol_a.csv": "68f934b5ac80ea5476d6d1d9db62204e12224e470773067e770a95b1b22a9f5b",
+    "test_inputs.csv": "abee7c05be987d462091748e41bfec5f9c33588a648d4d623a8abcdfaffc3f18",
+    "test_labels.csv": "f83effa53e87b9ea6236a5ba3ef68143d21056d1659d168503a6c2b074be77d2"
+  }
+}

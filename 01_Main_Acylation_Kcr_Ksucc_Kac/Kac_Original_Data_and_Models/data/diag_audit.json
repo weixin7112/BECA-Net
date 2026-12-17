@@ -1,0 +1,18 @@
+{
+  "protocol": "DIAGNOSTIC_ORIG_CSV_REPRO (CONTAINS 1,049 Split==test ROWS FROM PAPER CSV)",
+  "dev_rows": 5311,
+  "dev_pos": 761,
+  "dev_neg": 4550,
+  "dev_split_counts": {
+    "train": 3808,
+    "test": 1049,
+    "val": 454
+  },
+  "test_rows": 1092,
+  "test_pos": 150,
+  "test_neg": 942,
+  "test_rows_in_orig_train_csv": 1054,
+  "test_rows_unseen_in_orig_csv": 38,
+  "dev_full_matched": "5307/5311",
+  "test_full_matched": "1091/1092"
+}

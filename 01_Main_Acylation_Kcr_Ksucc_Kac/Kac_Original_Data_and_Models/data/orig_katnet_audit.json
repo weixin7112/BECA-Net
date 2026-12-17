@@ -1,0 +1,18 @@
+{
+  "unique_uniprot_proteins": 335,
+  "afdb_proteins_downloaded": 25,
+  "clean_dev_rows": 4262,
+  "clean_dev_pos": 625,
+  "clean_dev_neg": 3637,
+  "clean_afdb_matched": "227/4262 (5.33%)",
+  "leaked_dev_rows": 5311,
+  "leaked_dev_pos": 761,
+  "leaked_dev_neg": 4550,
+  "leaked_afdb_matched": "292/5311 (5.50%)",
+  "test_rows": 1092,
+  "test_pos": 150,
+  "test_neg": 942,
+  "test_afdb_matched": "65/1092 (5.95%)",
+  "test_in_clean_dev": 0,
+  "test_in_leaked_dev": 1054
+}
