@@ -1,0 +1,368 @@
+[{"stream_name":"stderr","time":6.02979094,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":6.029831264,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":6.8933714980000005,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.8934021229999995,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.893412367,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.893414912,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.489381827,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.489414869,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.489420281,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.489429759,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.701258939,"data":"Python: 3.13.16 | PyTorch: 2.11.0+cu130 | GPUs: 2\n"}
+,{"stream_name":"stdout","time":13.701293257,"data":"Disk /tmp: free=2698.4 GB / total=8758.4 GB\n"}
+,{"stream_name":"stdout","time":13.701296893,"data":"Disk /kaggle/working: free=20.9 GB / total=21.0 GB\n"}
+,{"stream_name":"stdout","time":24.959631886,"data":"Dependencies OK.\n"}
+,{"stream_name":"stdout","time":25.051746751,"data":"Wrote model_v9.py\n"}
+,{"stream_name":"stdout","time":25.051773559,"data":"Wrote cache_v9.py\n"}
+,{"stream_name":"stdout","time":25.051778429,"data":"Wrote decision_v9.py\n"}
+,{"stream_name":"stdout","time":25.051781965,"data":"Wrote compare_v9.py\n"}
+,{"stream_name":"stdout","time":25.051785511,"data":"Wrote run_v10_bioclean.py\n"}
+,{"stream_name":"stdout","time":25.051788915,"data":"Wrote run_v10_1_ks_kac.py\n"}
+,{"stream_name":"stdout","time":25.051792511,"data":"Wrote run_kmal_external.py\n"}
+,{"stream_name":"stdout","time":25.25003871,"data":"Located Kmal dataset file: /kaggle/input/kmalpred-bmc2026-data/kmal_raw_proteins.json\n"}
+,{"stream_name":"stdout","time":25.616773397,"data":"Verified Kmal Train.xlsx + Test.xlsx payload SHA-256: 941f48f81bb569e6 | bytes: 1663113\n"}
+,{"stream_name":"stderr","time":26.337647144,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":26.337684993,"data":"\n"}
+,{"stream_name":"stderr","time":26.337689512,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":81.834911082,"data":"Downloaded ESM-2 3B cleanly to: /tmp/hf_cache/hub/models--facebook--esm2_t36_3B_UR50D/snapshots/476b639933c8baad5ad09a60ac1a87f987b656fc\n"}
+,{"stream_name":"stdout","time":95.434894505,"data":"=== KAT-NET++ BIOCLEAN (FROZEN ESM-2 3B) KMAL EXTERNAL PREFLIGHT ===\n"}
+,{"stream_name":"stdout","time":95.637821817,"data":"=== KAT-NET++ BIOCLEAN (FROZEN ESM-2 3B) KMAL EXTERNAL PREFLIGHT ===\n"}
+,{"stream_name":"stdout","time":100.096518557,"data":"  [OK] KATNetBioCleanKmal trainable_params=7,014,055\n"}
+,{"stream_name":"stdout","time":100.299437151,"data":"  [OK] KATNetBioCleanKmal trainable_params=7,014,055\n"}
+,{"stream_name":"stdout","time":101.894704147,"data":"[Manifests] Train cached=27049 sites (2,107 proteins) | Test cached=19206 sites (639 proteins) | S1=8442-\u003e1136 | S2=9110-\u003e1278 | Test seq-overlap rows=93\n"}
+,{"stream_name":"stdout","time":101.980076733,"data":"\n"}
+,{"stream_name":"stdout","time":101.98013208,"data":"=== PHASE 1 (TRAIN): Sequence-First Frozen ESM-2 3B Encoding ===\n"}
+,{"stream_name":"stdout","time":102.097539935,"data":"[Manifests] Train cached=27049 sites (2,107 proteins) | Test cached=19206 sites (639 proteins) | S1=8442-\u003e1136 | S2=9110-\u003e1278 | Test seq-overlap rows=93\n"}
+,{"stream_name":"stdout","time":102.09757177,"data":"\n"}
+,{"stream_name":"stdout","time":102.097576193,"data":"=== PHASE 1 (TRAIN): Sequence-First Frozen ESM-2 3B Encoding ===\n"}
+,{"stream_name":"stdout","time":111.428746253,"data":"\n"}
+,{"stream_name":"stdout","time":111.650472786,"data":"\n"}
+,{"stream_name":"stdout","time":111.692283647,"data":"\n"}
+,{"stream_name":"stdout","time":111.900158652,"data":"\n"}
+,{"stream_name":"stdout","time":121.064795417,"data":"Loading weights:   0%|          | 0/582 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":121.065132165,"data":"Loading weights:   0%|          | 0/582 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":121.268082297,"data":"Loading weights:   0%|          | 0/582 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":121.268133379,"data":"Loading weights:   0%|          | 0/582 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":121.523833307,"data":"Loading weights:   3%|▎         | 16/582 [00:09\u003c05:31,  1.71it/s]\n"}
+,{"stream_name":"stdout","time":121.52389123,"data":"Loading weights:   3%|▎         | 16/582 [00:09\u003c05:41,  1.66it/s]\n"}
+,{"stream_name":"stdout","time":121.726999081,"data":"Loading weights:   3%|▎         | 16/582 [00:09\u003c05:31,  1.71it/s]\n"}
+,{"stream_name":"stdout","time":121.727044081,"data":"Loading weights:   3%|▎         | 16/582 [00:09\u003c05:41,  1.66it/s]\n"}
+,{"stream_name":"stdout","time":122.288729285,"data":"Loading weights:  97%|█████████▋| 564/582 [00:10\u003c00:00, 77.58it/s]\n"}
+,{"stream_name":"stdout","time":122.288767031,"data":"Loading weights: 100%|██████████| 582/582 [00:10\u003c00:00, 53.56it/s]\n"}
+,{"stream_name":"stdout","time":122.288773248,"data":"Loading weights:  97%|█████████▋| 564/582 [00:09\u003c00:00, 79.62it/s]\n"}
+,{"stream_name":"stdout","time":122.288778703,"data":"Loading weights: 100%|██████████| 582/582 [00:10\u003c00:00, 54.90it/s]\n"}
+,{"stream_name":"stdout","time":122.34375672,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: /tmp/hf_cache/hub/models--facebook--esm2_t36_3B_UR50D/snapshots/476b639933c8baad5ad09a60ac1a87f987b656fc\n"}
+,{"stream_name":"stdout","time":122.343813651,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stdout","time":122.343821006,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stdout","time":122.343825715,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":122.343830105,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":122.343834424,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":122.343838636,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":122.343865666,"data":"lm_head.decoder.weight    | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":122.343871418,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":122.343874514,"data":"\n"}
+,{"stream_name":"stdout","time":122.343878058,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":122.343881056,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":122.349778028,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: /tmp/hf_cache/hub/models--facebook--esm2_t36_3B_UR50D/snapshots/476b639933c8baad5ad09a60ac1a87f987b656fc\n"}
+,{"stream_name":"stdout","time":122.34981508,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stdout","time":122.349820436,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stdout","time":122.349824187,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":122.349828179,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":122.349831653,"data":"lm_head.decoder.weight    | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":122.349835463,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":122.349839056,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":122.349858738,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":122.349862833,"data":"\n"}
+,{"stream_name":"stdout","time":122.349866268,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":122.349869718,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":122.491517879,"data":"Loading weights:  97%|█████████▋| 564/582 [00:10\u003c00:00, 77.58it/s]\n"}
+,{"stream_name":"stdout","time":122.491589623,"data":"Loading weights: 100%|██████████| 582/582 [00:10\u003c00:00, 53.56it/s]\n"}
+,{"stream_name":"stdout","time":122.49160234,"data":"Loading weights:  97%|█████████▋| 564/582 [00:09\u003c00:00, 79.62it/s]\n"}
+,{"stream_name":"stdout","time":122.491607374,"data":"Loading weights: 100%|██████████| 582/582 [00:10\u003c00:00, 54.90it/s]\n"}
+,{"stream_name":"stdout","time":122.49161107,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: /tmp/hf_cache/hub/models--facebook--esm2_t36_3B_UR50D/snapshots/476b639933c8baad5ad09a60ac1a87f987b656fc\n"}
+,{"stream_name":"stdout","time":122.491620877,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stdout","time":122.491624775,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stdout","time":122.491628027,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":122.49163503,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":122.491640309,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":122.491647345,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":122.491653923,"data":"lm_head.decoder.weight    | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":122.491657579,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":122.491660698,"data":"\n"}
+,{"stream_name":"stdout","time":122.491670298,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":122.491673752,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":122.491698693,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: /tmp/hf_cache/hub/models--facebook--esm2_t36_3B_UR50D/snapshots/476b639933c8baad5ad09a60ac1a87f987b656fc\n"}
+,{"stream_name":"stdout","time":122.491709743,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stdout","time":122.49171555,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stdout","time":122.491719353,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":122.491727849,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":122.491733242,"data":"lm_head.decoder.weight    | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":122.491736784,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":122.491740293,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":122.491743795,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":122.491747321,"data":"\n"}
+,{"stream_name":"stdout","time":122.491750722,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":122.491753896,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":134.700711434,"data":"  [ESM3B train shard 1] 150/1053 proteins (0.4m)\n"}
+,{"stream_name":"stdout","time":134.754105666,"data":"  [ESM3B train shard 0] 150/1054 proteins (0.4m)\n"}
+,{"stream_name":"stdout","time":134.903303538,"data":"  [ESM3B train shard 1] 150/1053 proteins (0.4m)\n"}
+,{"stream_name":"stdout","time":134.903336949,"data":"  [ESM3B train shard 0] 150/1054 proteins (0.4m)\n"}
+,{"stream_name":"stdout","time":151.751428381,"data":"  [ESM3B train shard 0] 300/1054 proteins (0.7m)\n"}
+,{"stream_name":"stdout","time":151.815333343,"data":"  [ESM3B train shard 1] 300/1053 proteins (0.7m)\n"}
+,{"stream_name":"stdout","time":151.960131933,"data":"  [ESM3B train shard 0] 300/1054 proteins (0.7m)\n"}
+,{"stream_name":"stdout","time":151.960157639,"data":"  [ESM3B train shard 1] 300/1053 proteins (0.7m)\n"}
+,{"stream_name":"stdout","time":184.496213658,"data":"  [ESM3B train shard 0] 500/1054 proteins (1.2m)\n"}
+,{"stream_name":"stdout","time":184.703995498,"data":"  [ESM3B train shard 0] 500/1054 proteins (1.2m)\n"}
+,{"stream_name":"stdout","time":185.568414542,"data":"  [ESM3B train shard 1] 500/1053 proteins (1.3m)\n"}
+,{"stream_name":"stdout","time":185.771020368,"data":"  [ESM3B train shard 1] 500/1053 proteins (1.3m)\n"}
+,{"stream_name":"stdout","time":205.729974521,"data":"  [ESM3B train shard 0] 600/1054 proteins (1.6m)\n"}
+,{"stream_name":"stdout","time":205.932623596,"data":"  [ESM3B train shard 0] 600/1054 proteins (1.6m)\n"}
+,{"stream_name":"stdout","time":207.461072529,"data":"  [ESM3B train shard 1] 600/1053 proteins (1.6m)\n"}
+,{"stream_name":"stdout","time":207.664098468,"data":"  [ESM3B train shard 1] 600/1053 proteins (1.6m)\n"}
+,{"stream_name":"stdout","time":234.300629433,"data":"  [ESM3B train shard 0] 700/1054 proteins (2.1m)\n"}
+,{"stream_name":"stdout","time":234.509705382,"data":"  [ESM3B train shard 0] 700/1054 proteins (2.1m)\n"}
+,{"stream_name":"stdout","time":237.133192333,"data":"  [ESM3B train shard 1] 700/1053 proteins (2.1m)\n"}
+,{"stream_name":"stdout","time":237.335592441,"data":"  [ESM3B train shard 1] 700/1053 proteins (2.1m)\n"}
+,{"stream_name":"stdout","time":270.596128617,"data":"  [ESM3B train shard 0] 800/1054 proteins (2.7m)\n"}
+,{"stream_name":"stdout","time":270.804955676,"data":"  [ESM3B train shard 0] 800/1054 proteins (2.7m)\n"}
+,{"stream_name":"stdout","time":277.545227789,"data":"  [ESM3B train shard 1] 800/1053 proteins (2.8m)\n"}
+,{"stream_name":"stdout","time":277.747403632,"data":"  [ESM3B train shard 1] 800/1053 proteins (2.8m)\n"}
+,{"stream_name":"stdout","time":342.871070085,"data":"  [ESM3B train shard 0] 900/1054 proteins (3.9m)\n"}
+,{"stream_name":"stdout","time":343.080335944,"data":"  [ESM3B train shard 0] 900/1054 proteins (3.9m)\n"}
+,{"stream_name":"stdout","time":359.268442343,"data":"  [ESM3B train shard 1] 900/1053 proteins (4.2m)\n"}
+,{"stream_name":"stdout","time":359.471124747,"data":"  [ESM3B train shard 1] 900/1053 proteins (4.2m)\n"}
+,{"stream_name":"stdout","time":432.286065343,"data":"  [ESM3B train shard 0] 1000/1054 proteins (5.4m)\n"}
+,{"stream_name":"stdout","time":432.498558203,"data":"  [ESM3B train shard 0] 1000/1054 proteins (5.4m)\n"}
+,{"stream_name":"stdout","time":460.02215978,"data":"  [ESM3B train shard 1] 1000/1053 proteins (5.8m)\n"}
+,{"stream_name":"stdout","time":460.224863712,"data":"  [ESM3B train shard 1] 1000/1053 proteins (5.8m)\n"}
+,{"stream_name":"stdout","time":523.925683456,"data":"  [ESM3B train shard 0] 1054/1054 proteins (6.9m)\n"}
+,{"stream_name":"stdout","time":524.132766401,"data":"  [ESM3B train shard 0] 1054/1054 proteins (6.9m)\n"}
+,{"stream_name":"stdout","time":524.810694289,"data":"[ESM3B train shard 0] DONE (1054 proteins, 13918 sites) in 6.91 min\n"}
+,{"stream_name":"stdout","time":525.01343257,"data":"[ESM3B train shard 0] DONE (1054 proteins, 13918 sites) in 6.91 min\n"}
+,{"stream_name":"stdout","time":559.765930869,"data":"  [ESM3B train shard 1] 1053/1053 proteins (7.5m)\n"}
+,{"stream_name":"stdout","time":559.973201984,"data":"  [ESM3B train shard 1] 1053/1053 proteins (7.5m)\n"}
+,{"stream_name":"stdout","time":560.627958282,"data":"[ESM3B train shard 1] DONE (1053 proteins, 13131 sites) in 7.51 min\n"}
+,{"stream_name":"stdout","time":560.830161863,"data":"[ESM3B train shard 1] DONE (1053 proteins, 13131 sites) in 7.51 min\n"}
+,{"stream_name":"stdout","time":561.834828664,"data":"\n"}
+,{"stream_name":"stdout","time":561.83487931,"data":"=== PHASE 1 (TEST): Sequence-First Frozen ESM-2 3B Encoding ===\n"}
+,{"stream_name":"stdout","time":562.048949969,"data":"\n"}
+,{"stream_name":"stdout","time":562.049012982,"data":"=== PHASE 1 (TEST): Sequence-First Frozen ESM-2 3B Encoding ===\n"}
+,{"stream_name":"stdout","time":570.723998102,"data":"\n"}
+,{"stream_name":"stdout","time":570.942936358,"data":"\n"}
+,{"stream_name":"stdout","time":572.634191238,"data":"\n"}
+,{"stream_name":"stdout","time":572.846283507,"data":"\n"}
+,{"stream_name":"stdout","time":574.828324362,"data":"Loading weights:   0%|          | 0/582 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":574.940173654,"data":"Loading weights:   3%|▎         | 16/582 [00:04\u003c02:25,  3.89it/s]\n"}
+,{"stream_name":"stdout","time":575.038342096,"data":"Loading weights:   0%|          | 0/582 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":575.038414247,"data":"Loading weights:   3%|▎         | 16/582 [00:04\u003c02:25,  3.89it/s]\n"}
+,{"stream_name":"stdout","time":575.058406116,"data":"Loading weights:  25%|██▍       | 145/582 [00:04\u003c00:09, 46.93it/s]\n"}
+,{"stream_name":"stdout","time":575.111082903,"data":"Loading weights:  57%|█████▋    | 332/582 [00:04\u003c00:01, 129.38it/s]\n"}
+,{"stream_name":"stdout","time":575.111181658,"data":"Loading weights: 100%|██████████| 582/582 [00:04\u003c00:00, 132.73it/s]\n"}
+,{"stream_name":"stdout","time":575.24802491,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: /tmp/hf_cache/hub/models--facebook--esm2_t36_3B_UR50D/snapshots/476b639933c8baad5ad09a60ac1a87f987b656fc\n"}
+,{"stream_name":"stdout","time":575.248099516,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stdout","time":575.248107198,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stdout","time":575.248113226,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":575.248648308,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":575.248664803,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":575.24867027,"data":"lm_head.decoder.weight    | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":575.248930104,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":575.249081048,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":575.249092034,"data":"\n"}
+,{"stream_name":"stdout","time":575.249098117,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":575.249103617,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":575.258935098,"data":"Loading weights:  25%|██▍       | 145/582 [00:04\u003c00:09, 46.93it/s]\n"}
+,{"stream_name":"stdout","time":575.259006878,"data":"Loading weights:  57%|█████▋    | 332/582 [00:04\u003c00:01, 129.38it/s]\n"}
+,{"stream_name":"stdout","time":575.259016224,"data":"Loading weights: 100%|██████████| 582/582 [00:04\u003c00:00, 132.73it/s]\n"}
+,{"stream_name":"stdout","time":575.259022635,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: /tmp/hf_cache/hub/models--facebook--esm2_t36_3B_UR50D/snapshots/476b639933c8baad5ad09a60ac1a87f987b656fc\n"}
+,{"stream_name":"stdout","time":575.25902927,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stdout","time":575.259035414,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stdout","time":575.259040573,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":575.259046037,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":575.259376399,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":575.259386717,"data":"lm_head.decoder.weight    | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":575.2593927,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":575.259397589,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":575.259402852,"data":"\n"}
+,{"stream_name":"stdout","time":575.259408072,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":575.25941332,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":575.685017815,"data":"Loading weights:   0%|          | 0/582 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":575.779719241,"data":"Loading weights:   3%|▎         | 16/582 [00:03\u003c01:48,  5.22it/s]\n"}
+,{"stream_name":"stdout","time":575.779762715,"data":"Loading weights: 100%|██████████| 582/582 [00:03\u003c00:00, 184.18it/s]\n"}
+,{"stream_name":"stdout","time":575.809685038,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: /tmp/hf_cache/hub/models--facebook--esm2_t36_3B_UR50D/snapshots/476b639933c8baad5ad09a60ac1a87f987b656fc\n"}
+,{"stream_name":"stdout","time":575.809726747,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stdout","time":575.809744043,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stdout","time":575.809748729,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":575.809752597,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":575.809756648,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":575.809760367,"data":"lm_head.decoder.weight    | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":575.809958128,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":575.809969772,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":575.809974065,"data":"\n"}
+,{"stream_name":"stdout","time":575.809978005,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":575.810016147,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":575.8924958,"data":"Loading weights:   0%|          | 0/582 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":575.89254195,"data":"Loading weights:   3%|▎         | 16/582 [00:03\u003c01:48,  5.22it/s]\n"}
+,{"stream_name":"stdout","time":575.892560282,"data":"Loading weights: 100%|██████████| 582/582 [00:03\u003c00:00, 184.18it/s]\n"}
+,{"stream_name":"stdout","time":575.89256532,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: /tmp/hf_cache/hub/models--facebook--esm2_t36_3B_UR50D/snapshots/476b639933c8baad5ad09a60ac1a87f987b656fc\n"}
+,{"stream_name":"stdout","time":575.892570671,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stdout","time":575.892575218,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stdout","time":575.892579145,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":575.89258311,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":575.892587377,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":575.892591179,"data":"lm_head.decoder.weight    | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":575.892594955,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":575.892599468,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":575.8926042,"data":"\n"}
+,{"stream_name":"stdout","time":575.8926083,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":575.89261263,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":594.309758561,"data":"  [ESM3B test shard 0] 150/320 proteins (0.4m)\n"}
+,{"stream_name":"stdout","time":594.528591654,"data":"  [ESM3B test shard 0] 150/320 proteins (0.4m)\n"}
+,{"stream_name":"stdout","time":595.894468616,"data":"  [ESM3B test shard 1] 150/319 proteins (0.4m)\n"}
+,{"stream_name":"stdout","time":596.097961902,"data":"  [ESM3B test shard 1] 150/319 proteins (0.4m)\n"}
+,{"stream_name":"stdout","time":604.599063196,"data":"  [ESM3B test shard 0] 200/320 proteins (0.6m)\n"}
+,{"stream_name":"stdout","time":604.801865589,"data":"  [ESM3B test shard 0] 200/320 proteins (0.6m)\n"}
+,{"stream_name":"stdout","time":607.468147775,"data":"  [ESM3B test shard 1] 200/319 proteins (0.6m)\n"}
+,{"stream_name":"stdout","time":607.67109261,"data":"  [ESM3B test shard 1] 200/319 proteins (0.6m)\n"}
+,{"stream_name":"stdout","time":653.045113954,"data":"  [ESM3B test shard 0] 300/320 proteins (1.4m)\n"}
+,{"stream_name":"stdout","time":653.258038703,"data":"  [ESM3B test shard 0] 300/320 proteins (1.4m)\n"}
+,{"stream_name":"stdout","time":661.546036113,"data":"  [ESM3B test shard 1] 300/319 proteins (1.5m)\n"}
+,{"stream_name":"stdout","time":661.748053801,"data":"  [ESM3B test shard 1] 300/319 proteins (1.5m)\n"}
+,{"stream_name":"stdout","time":681.45306974,"data":"  [ESM3B test shard 0] 320/320 proteins (1.9m)\n"}
+,{"stream_name":"stdout","time":681.656779314,"data":"  [ESM3B test shard 0] 320/320 proteins (1.9m)\n"}
+,{"stream_name":"stdout","time":684.502503973,"data":"[ESM3B test shard 0] DONE (320 proteins, 9814 sites) in 1.91 min\n"}
+,{"stream_name":"stdout","time":684.715548826,"data":"[ESM3B test shard 0] DONE (320 proteins, 9814 sites) in 1.91 min\n"}
+,{"stream_name":"stdout","time":690.406382163,"data":"  [ESM3B test shard 1] 319/319 proteins (2.0m)\n"}
+,{"stream_name":"stdout","time":690.608792468,"data":"  [ESM3B test shard 1] 319/319 proteins (2.0m)\n"}
+,{"stream_name":"stdout","time":693.166041793,"data":"[ESM3B test shard 1] DONE (319 proteins, 9392 sites) in 2.05 min\n"}
+,{"stream_name":"stdout","time":693.36865783,"data":"[ESM3B test shard 1] DONE (319 proteins, 9392 sites) in 2.05 min\n"}
+,{"stream_name":"stdout","time":694.446474217,"data":"\n"}
+,{"stream_name":"stdout","time":694.446501463,"data":"=== PHASE 2: Training ALL Kmal Settings (S1, S2, S3 1:2..1:4.5; S3_1to1 reuses S1!) ===\n"}
+,{"stream_name":"stdout","time":694.446507147,"data":"\n"}
+,{"stream_name":"stdout","time":694.446511326,"data":"--- Running S1_Balanced ---\n"}
+,{"stream_name":"stdout","time":694.660995561,"data":"\n"}
+,{"stream_name":"stdout","time":694.661053972,"data":"=== PHASE 2: Training ALL Kmal Settings (S1, S2, S3 1:2..1:4.5; S3_1to1 reuses S1!) ===\n"}
+,{"stream_name":"stdout","time":694.661060161,"data":"\n"}
+,{"stream_name":"stdout","time":694.661064223,"data":"--- Running S1_Balanced ---\n"}
+,{"stream_name":"stdout","time":894.452488445,"data":"[S1_Balanced | Fold 1 | ep=3 | pw=1.00] Val ACC=0.7600 MCC=0.5199 AUROC=0.8373 AUPRC=0.8142 (3.17m)\n"}
+,{"stream_name":"stdout","time":894.663909139,"data":"[S1_Balanced | Fold 1 | ep=3 | pw=1.00] Val ACC=0.7600 MCC=0.5199 AUROC=0.8373 AUPRC=0.8142 (3.17m)\n"}
+,{"stream_name":"stdout","time":895.863327789,"data":"[S1_Balanced | Fold 2 | ep=3 | pw=1.00] Val ACC=0.7615 MCC=0.5237 AUROC=0.8420 AUPRC=0.8333 (3.20m)\n"}
+,{"stream_name":"stdout","time":896.066187875,"data":"[S1_Balanced | Fold 2 | ep=3 | pw=1.00] Val ACC=0.7615 MCC=0.5237 AUROC=0.8420 AUPRC=0.8333 (3.20m)\n"}
+,{"stream_name":"stdout","time":1072.215587508,"data":"[S1_Balanced | Fold 3 | ep=4 | pw=1.00] Val ACC=0.7611 MCC=0.5199 AUROC=0.8409 AUPRC=0.8326 (2.96m)\n"}
+,{"stream_name":"stdout","time":1072.429003874,"data":"[S1_Balanced | Fold 3 | ep=4 | pw=1.00] Val ACC=0.7611 MCC=0.5199 AUROC=0.8409 AUPRC=0.8326 (2.96m)\n"}
+,{"stream_name":"stdout","time":1072.661238526,"data":"[S1_Balanced | Fold 4 | ep=3 | pw=1.00] Val ACC=0.7697 MCC=0.5403 AUROC=0.8386 AUPRC=0.7909 (2.94m)\n"}
+,{"stream_name":"stdout","time":1072.864371498,"data":"[S1_Balanced | Fold 4 | ep=3 | pw=1.00] Val ACC=0.7697 MCC=0.5403 AUROC=0.8386 AUPRC=0.7909 (2.94m)\n"}
+,{"stream_name":"stdout","time":1229.275874196,"data":"[S1_Balanced | Fold 5 | ep=3 | pw=1.00] Val ACC=0.7599 MCC=0.5208 AUROC=0.8426 AUPRC=0.8052 (2.61m)\n"}
+,{"stream_name":"stdout","time":1229.486664287,"data":"[S1_Balanced | Fold 5 | ep=3 | pw=1.00] Val ACC=0.7599 MCC=0.5208 AUROC=0.8426 AUPRC=0.8052 (2.61m)\n"}
+,{"stream_name":"stdout","time":1231.166963878,"data":"\n"}
+,{"stream_name":"stdout","time":1231.166997357,"data":"--- Running S2_NoTrim ---\n"}
+,{"stream_name":"stdout","time":1231.371551098,"data":"\n"}
+,{"stream_name":"stdout","time":1231.371594206,"data":"--- Running S2_NoTrim ---\n"}
+,{"stream_name":"stdout","time":1434.446005102,"data":"[S2_NoTrim   | Fold 2 | ep=4 | pw=1.00] Val ACC=0.7570 MCC=0.5151 AUROC=0.8359 AUPRC=0.8155 (3.25m)\n"}
+,{"stream_name":"stdout","time":1434.656714097,"data":"[S2_NoTrim   | Fold 2 | ep=4 | pw=1.00] Val ACC=0.7570 MCC=0.5151 AUROC=0.8359 AUPRC=0.8155 (3.25m)\n"}
+,{"stream_name":"stdout","time":1438.649254511,"data":"[S2_NoTrim   | Fold 1 | ep=3 | pw=1.00] Val ACC=0.7821 MCC=0.5639 AUROC=0.8492 AUPRC=0.8292 (3.32m)\n"}
+,{"stream_name":"stdout","time":1438.852008031,"data":"[S2_NoTrim   | Fold 1 | ep=3 | pw=1.00] Val ACC=0.7821 MCC=0.5639 AUROC=0.8492 AUPRC=0.8292 (3.32m)\n"}
+,{"stream_name":"stdout","time":1623.744698171,"data":"[S2_NoTrim   | Fold 4 | ep=3 | pw=1.00] Val ACC=0.7802 MCC=0.5593 AUROC=0.8563 AUPRC=0.8304 (3.15m)\n"}
+,{"stream_name":"stdout","time":1623.955830931,"data":"[S2_NoTrim   | Fold 4 | ep=3 | pw=1.00] Val ACC=0.7802 MCC=0.5593 AUROC=0.8563 AUPRC=0.8304 (3.15m)\n"}
+,{"stream_name":"stdout","time":1630.331313848,"data":"[S2_NoTrim   | Fold 3 | ep=4 | pw=1.00] Val ACC=0.7557 MCC=0.5101 AUROC=0.8311 AUPRC=0.8216 (3.19m)\n"}
+,{"stream_name":"stdout","time":1630.533570465,"data":"[S2_NoTrim   | Fold 3 | ep=4 | pw=1.00] Val ACC=0.7557 MCC=0.5101 AUROC=0.8311 AUPRC=0.8216 (3.19m)\n"}
+,{"stream_name":"stdout","time":1799.26360204,"data":"[S2_NoTrim   | Fold 5 | ep=3 | pw=1.00] Val ACC=0.7571 MCC=0.5140 AUROC=0.8396 AUPRC=0.8078 (2.81m)\n"}
+,{"stream_name":"stdout","time":1799.471426475,"data":"[S2_NoTrim   | Fold 5 | ep=3 | pw=1.00] Val ACC=0.7571 MCC=0.5140 AUROC=0.8396 AUPRC=0.8078 (2.81m)\n"}
+,{"stream_name":"stdout","time":1801.123244304,"data":"\n"}
+,{"stream_name":"stdout","time":1801.123288526,"data":"--- Running S3_1to2 ---\n"}
+,{"stream_name":"stdout","time":1801.327954819,"data":"\n"}
+,{"stream_name":"stdout","time":1801.328001779,"data":"--- Running S3_1to2 ---\n"}
+,{"stream_name":"stdout","time":2013.73654059,"data":"[S3_1to2     | Fold 1 | ep=3 | pw=1.41] Val ACC=0.7796 MCC=0.5210 AUROC=0.8502 AUPRC=0.7304 (3.41m)\n"}
+,{"stream_name":"stdout","time":2013.950051866,"data":"[S3_1to2     | Fold 1 | ep=3 | pw=1.41] Val ACC=0.7796 MCC=0.5210 AUROC=0.8502 AUPRC=0.7304 (3.41m)\n"}
+,{"stream_name":"stdout","time":2025.488344687,"data":"[S3_1to2     | Fold 2 | ep=3 | pw=1.41] Val ACC=0.7879 MCC=0.5315 AUROC=0.8556 AUPRC=0.7489 (3.60m)\n"}
+,{"stream_name":"stdout","time":2025.691437165,"data":"[S3_1to2     | Fold 2 | ep=3 | pw=1.41] Val ACC=0.7879 MCC=0.5315 AUROC=0.8556 AUPRC=0.7489 (3.60m)\n"}
+,{"stream_name":"stdout","time":2226.455509961,"data":"[S3_1to2     | Fold 3 | ep=4 | pw=1.41] Val ACC=0.7774 MCC=0.5176 AUROC=0.8521 AUPRC=0.7335 (3.54m)\n"}
+,{"stream_name":"stdout","time":2226.66687949,"data":"[S3_1to2     | Fold 3 | ep=4 | pw=1.41] Val ACC=0.7774 MCC=0.5176 AUROC=0.8521 AUPRC=0.7335 (3.54m)\n"}
+,{"stream_name":"stdout","time":2234.4593414,"data":"[S3_1to2     | Fold 4 | ep=3 | pw=1.41] Val ACC=0.7841 MCC=0.5117 AUROC=0.8494 AUPRC=0.6825 (3.48m)\n"}
+,{"stream_name":"stdout","time":2234.661762747,"data":"[S3_1to2     | Fold 4 | ep=3 | pw=1.41] Val ACC=0.7841 MCC=0.5117 AUROC=0.8494 AUPRC=0.6825 (3.48m)\n"}
+,{"stream_name":"stdout","time":2467.062043163,"data":"[S3_1to2     | Fold 5 | ep=3 | pw=1.41] Val ACC=0.7913 MCC=0.5308 AUROC=0.8595 AUPRC=0.7174 (4.00m)\n"}
+,{"stream_name":"stdout","time":2467.269986332,"data":"[S3_1to2     | Fold 5 | ep=3 | pw=1.41] Val ACC=0.7913 MCC=0.5308 AUROC=0.8595 AUPRC=0.7174 (4.00m)\n"}
+,{"stream_name":"stdout","time":2468.813312561,"data":"\n"}
+,{"stream_name":"stdout","time":2468.813345753,"data":"--- Running S3_1to3 ---\n"}
+,{"stream_name":"stdout","time":2469.025294747,"data":"\n"}
+,{"stream_name":"stdout","time":2469.025340569,"data":"--- Running S3_1to3 ---\n"}
+,{"stream_name":"stdout","time":2737.755496682,"data":"[S3_1to3     | Fold 1 | ep=3 | pw=1.73] Val ACC=0.8080 MCC=0.5221 AUROC=0.8625 AUPRC=0.6739 (4.34m)\n"}
+,{"stream_name":"stdout","time":2737.970256689,"data":"[S3_1to3     | Fold 1 | ep=3 | pw=1.73] Val ACC=0.8080 MCC=0.5221 AUROC=0.8625 AUPRC=0.6739 (4.34m)\n"}
+,{"stream_name":"stdout","time":2739.703871264,"data":"[S3_1to3     | Fold 2 | ep=3 | pw=1.73] Val ACC=0.8094 MCC=0.5094 AUROC=0.8570 AUPRC=0.6647 (4.37m)\n"}
+,{"stream_name":"stdout","time":2739.906545509,"data":"[S3_1to3     | Fold 2 | ep=3 | pw=1.73] Val ACC=0.8094 MCC=0.5094 AUROC=0.8570 AUPRC=0.6647 (4.37m)\n"}
+,{"stream_name":"stdout","time":3006.881433603,"data":"[S3_1to3     | Fold 4 | ep=2 | pw=1.73] Val ACC=0.8087 MCC=0.5052 AUROC=0.8550 AUPRC=0.6002 (4.45m)\n"}
+,{"stream_name":"stdout","time":3007.092677252,"data":"[S3_1to3     | Fold 4 | ep=2 | pw=1.73] Val ACC=0.8087 MCC=0.5052 AUROC=0.8550 AUPRC=0.6002 (4.45m)\n"}
+,{"stream_name":"stdout","time":3009.35178385,"data":"[S3_1to3     | Fold 3 | ep=4 | pw=1.73] Val ACC=0.8058 MCC=0.5031 AUROC=0.8582 AUPRC=0.6860 (4.52m)\n"}
+,{"stream_name":"stdout","time":3009.555167091,"data":"[S3_1to3     | Fold 3 | ep=4 | pw=1.73] Val ACC=0.8058 MCC=0.5031 AUROC=0.8582 AUPRC=0.6860 (4.52m)\n"}
+,{"stream_name":"stdout","time":3247.735051806,"data":"[S3_1to3     | Fold 5 | ep=2 | pw=1.73] Val ACC=0.8178 MCC=0.4960 AUROC=0.8654 AUPRC=0.6550 (3.97m)\n"}
+,{"stream_name":"stdout","time":3247.947640189,"data":"[S3_1to3     | Fold 5 | ep=2 | pw=1.73] Val ACC=0.8178 MCC=0.4960 AUROC=0.8654 AUPRC=0.6550 (3.97m)\n"}
+,{"stream_name":"stdout","time":3249.589348412,"data":"\n"}
+,{"stream_name":"stdout","time":3249.589393222,"data":"--- Running S3_1to4.5 ---\n"}
+,{"stream_name":"stdout","time":3249.804042828,"data":"\n"}
+,{"stream_name":"stdout","time":3249.804076367,"data":"--- Running S3_1to4.5 ---\n"}
+,{"stream_name":"stdout","time":3620.343122259,"data":"[S3_1to4.5   | Fold 2 | ep=2 | pw=2.12] Val ACC=0.8362 MCC=0.4800 AUROC=0.8575 AUPRC=0.5671 (6.04m)\n"}
+,{"stream_name":"stdout","time":3620.557675421,"data":"[S3_1to4.5   | Fold 2 | ep=2 | pw=2.12] Val ACC=0.8362 MCC=0.4800 AUROC=0.8575 AUPRC=0.5671 (6.04m)\n"}
+,{"stream_name":"stdout","time":3621.074944203,"data":"[S3_1to4.5   | Fold 1 | ep=3 | pw=2.12] Val ACC=0.8286 MCC=0.4846 AUROC=0.8622 AUPRC=0.5835 (6.05m)\n"}
+,{"stream_name":"stdout","time":3621.277392901,"data":"[S3_1to4.5   | Fold 1 | ep=3 | pw=2.12] Val ACC=0.8286 MCC=0.4846 AUROC=0.8622 AUPRC=0.5835 (6.05m)\n"}
+,{"stream_name":"stdout","time":3980.205797723,"data":"[S3_1to4.5   | Fold 4 | ep=2 | pw=2.12] Val ACC=0.8271 MCC=0.4469 AUROC=0.8587 AUPRC=0.5263 (5.99m)\n"}
+,{"stream_name":"stdout","time":3980.421314998,"data":"[S3_1to4.5   | Fold 4 | ep=2 | pw=2.12] Val ACC=0.8271 MCC=0.4469 AUROC=0.8587 AUPRC=0.5263 (5.99m)\n"}
+,{"stream_name":"stdout","time":3988.764535164,"data":"[S3_1to4.5   | Fold 3 | ep=3 | pw=2.12] Val ACC=0.8213 MCC=0.4776 AUROC=0.8631 AUPRC=0.6017 (6.12m)\n"}
+,{"stream_name":"stdout","time":3988.966837951,"data":"[S3_1to4.5   | Fold 3 | ep=3 | pw=2.12] Val ACC=0.8213 MCC=0.4776 AUROC=0.8631 AUPRC=0.6017 (6.12m)\n"}
+,{"stream_name":"stdout","time":4305.247104489,"data":"[S3_1to4.5   | Fold 5 | ep=3 | pw=2.12] Val ACC=0.8423 MCC=0.4681 AUROC=0.8675 AUPRC=0.5715 (5.27m)\n"}
+,{"stream_name":"stdout","time":4305.455195204,"data":"[S3_1to4.5   | Fold 5 | ep=3 | pw=2.12] Val ACC=0.8423 MCC=0.4681 AUROC=0.8675 AUPRC=0.5715 (5.27m)\n"}
+,{"stream_name":"stdout","time":4307.11915225,"data":"\n"}
+,{"stream_name":"stdout","time":4307.119203026,"data":"=== PHASE 3: Final Evaluation (Fixed tau=0.50, Zero OOF Tuning) ===\n"}
+,{"stream_name":"stdout","time":4307.321426674,"data":"\n"}
+,{"stream_name":"stdout","time":4307.321462835,"data":"=== PHASE 3: Final Evaluation (Fixed tau=0.50, Zero OOF Tuning) ===\n"}
+,{"stream_name":"stdout","time":4307.715446453,"data":"\n"}
+,{"stream_name":"stdout","time":4307.715490819,"data":"=== S1_Balanced ===\n"}
+,{"stream_name":"stdout","time":4307.715496156,"data":"  5-Fold OOF CV   (N=8442): ACC=0.7624 MCC=0.5250 AUROC=0.8391 AUPRC=0.8125 F1=0.7663\n"}
+,{"stream_name":"stdout","time":4307.715499899,"data":"  Official Test   (N=1136): ACC=0.7746 MCC=0.5501 AUROC=0.8403 AUPRC=0.8129 F1=0.7804 Kappa=0.5493 SN=0.8011 SP=0.7482\n"}
+,{"stream_name":"stdout","time":4307.715504,"data":"  Strict 0-Ovlp   (N=1127): ACC=0.7746 MCC=0.5500 AUROC=0.8407 AUPRC=0.8130\n"}
+,{"stream_name":"stdout","time":4307.715507928,"data":"  100x Balanced   (N=1136): ACC=0.7692±0.0096 MCC=0.5395±0.0186 AUROC=0.8398±0.0098 AUPRC=0.8156±0.0148\n"}
+,{"stream_name":"stdout","time":4307.917944479,"data":"\n"}
+,{"stream_name":"stdout","time":4307.917989492,"data":"=== S1_Balanced ===\n"}
+,{"stream_name":"stdout","time":4307.917995341,"data":"  5-Fold OOF CV   (N=8442): ACC=0.7624 MCC=0.5250 AUROC=0.8391 AUPRC=0.8125 F1=0.7663\n"}
+,{"stream_name":"stdout","time":4307.917999515,"data":"  Official Test   (N=1136): ACC=0.7746 MCC=0.5501 AUROC=0.8403 AUPRC=0.8129 F1=0.7804 Kappa=0.5493 SN=0.8011 SP=0.7482\n"}
+,{"stream_name":"stdout","time":4307.918003579,"data":"  Strict 0-Ovlp   (N=1127): ACC=0.7746 MCC=0.5500 AUROC=0.8407 AUPRC=0.8130\n"}
+,{"stream_name":"stdout","time":4307.918007313,"data":"  100x Balanced   (N=1136): ACC=0.7692±0.0096 MCC=0.5395±0.0186 AUROC=0.8398±0.0098 AUPRC=0.8156±0.0148\n"}
+,{"stream_name":"stdout","time":4308.125233804,"data":"\n"}
+,{"stream_name":"stdout","time":4308.125271692,"data":"=== S2_NoTrim ===\n"}
+,{"stream_name":"stdout","time":4308.125275228,"data":"  5-Fold OOF CV   (N=9110): ACC=0.7665 MCC=0.5331 AUROC=0.8402 AUPRC=0.8153 F1=0.7684\n"}
+,{"stream_name":"stdout","time":4308.125277809,"data":"  Official Test   (N=1278): ACC=0.7621 MCC=0.5244 AUROC=0.8372 AUPRC=0.8118 F1=0.7651 Kappa=0.5243 SN=0.7746 SP=0.7496\n"}
+,{"stream_name":"stdout","time":4308.125280164,"data":"  Strict 0-Ovlp   (N=1271): ACC=0.7616 MCC=0.5234 AUROC=0.8371 AUPRC=0.8108\n"}
+,{"stream_name":"stdout","time":4308.125282533,"data":"  100x Balanced   (N=1278): ACC=0.7619±0.0075 MCC=0.5239±0.0148 AUROC=0.8367±0.0075 AUPRC=0.8137±0.0118\n"}
+,{"stream_name":"stdout","time":4308.218026569,"data":"  [S3_1to1   | Test 1:8  ] BACC=77.52% AUROC=0.8394 AUPRC=0.3808 MCC=0.3734 Kappa=0.3074 SN=80.11% SP=74.93% F1=0.4209\n"}
+,{"stream_name":"stdout","time":4308.218071782,"data":"  [S3_1to1   | Test 1:30 ] BACC=76.97% AUROC=0.8400 AUPRC=0.1497 MCC=0.2119 F1=0.1652\n"}
+,{"stream_name":"stdout","time":4308.313216305,"data":"  [S3_1to2   | Test 1:8  ] BACC=76.24% AUROC=0.8520 AUPRC=0.4285 MCC=0.3905 Kappa=0.3552 SN=69.89% SP=82.59% F1=0.4522\n"}
+,{"stream_name":"stdout","time":4308.313261243,"data":"  [S3_1to2   | Test 1:30 ] BACC=76.17% AUROC=0.8523 AUPRC=0.1766 MCC=0.2340 F1=0.1998\n"}
+,{"stream_name":"stdout","time":4308.327739902,"data":"\n"}
+,{"stream_name":"stdout","time":4308.327775508,"data":"=== S2_NoTrim ===\n"}
+,{"stream_name":"stdout","time":4308.327780984,"data":"  5-Fold OOF CV   (N=9110): ACC=0.7665 MCC=0.5331 AUROC=0.8402 AUPRC=0.8153 F1=0.7684\n"}
+,{"stream_name":"stdout","time":4308.327785467,"data":"  Official Test   (N=1278): ACC=0.7621 MCC=0.5244 AUROC=0.8372 AUPRC=0.8118 F1=0.7651 Kappa=0.5243 SN=0.7746 SP=0.7496\n"}
+,{"stream_name":"stdout","time":4308.327790043,"data":"  Strict 0-Ovlp   (N=1271): ACC=0.7616 MCC=0.5234 AUROC=0.8371 AUPRC=0.8108\n"}
+,{"stream_name":"stdout","time":4308.3277942,"data":"  100x Balanced   (N=1278): ACC=0.7619±0.0075 MCC=0.5239±0.0148 AUROC=0.8367±0.0075 AUPRC=0.8137±0.0118\n"}
+,{"stream_name":"stdout","time":4308.327815212,"data":"  [S3_1to1   | Test 1:8  ] BACC=77.52% AUROC=0.8394 AUPRC=0.3808 MCC=0.3734 Kappa=0.3074 SN=80.11% SP=74.93% F1=0.4209\n"}
+,{"stream_name":"stdout","time":4308.327819676,"data":"  [S3_1to1   | Test 1:30 ] BACC=76.97% AUROC=0.8400 AUPRC=0.1497 MCC=0.2119 F1=0.1652\n"}
+,{"stream_name":"stdout","time":4308.327824475,"data":"  [S3_1to2   | Test 1:8  ] BACC=76.24% AUROC=0.8520 AUPRC=0.4285 MCC=0.3905 Kappa=0.3552 SN=69.89% SP=82.59% F1=0.4522\n"}
+,{"stream_name":"stdout","time":4308.327829021,"data":"  [S3_1to2   | Test 1:30 ] BACC=76.17% AUROC=0.8523 AUPRC=0.1766 MCC=0.2340 F1=0.1998\n"}
+,{"stream_name":"stdout","time":4308.412295071,"data":"  [S3_1to3   | Test 1:8  ] BACC=75.53% AUROC=0.8581 AUPRC=0.4301 MCC=0.4016 Kappa=0.3789 SN=65.32% SP=85.74% F1=0.4675\n"}
+,{"stream_name":"stdout","time":4308.412351364,"data":"  [S3_1to3   | Test 1:30 ] BACC=75.61% AUROC=0.8583 AUPRC=0.1779 MCC=0.2477 F1=0.2210\n"}
+,{"stream_name":"stdout","time":4308.518995653,"data":"  [S3_1to4.5 | Test 1:8  ] BACC=75.13% AUROC=0.8629 AUPRC=0.4470 MCC=0.4144 Kappa=0.3998 SN=62.32% SP=87.94% F1=0.4816\n"}
+,{"stream_name":"stdout","time":4308.51905136,"data":"  [S3_1to4.5 | Test 1:30 ] BACC=75.20% AUROC=0.8630 AUPRC=0.1856 MCC=0.2595 F1=0.2386\n"}
+,{"stream_name":"stdout","time":4308.614664141,"data":"  [S3_1to3   | Test 1:8  ] BACC=75.53% AUROC=0.8581 AUPRC=0.4301 MCC=0.4016 Kappa=0.3789 SN=65.32% SP=85.74% F1=0.4675\n"}
+,{"stream_name":"stdout","time":4308.614694051,"data":"  [S3_1to3   | Test 1:30 ] BACC=75.61% AUROC=0.8583 AUPRC=0.1779 MCC=0.2477 F1=0.2210\n"}
+,{"stream_name":"stdout","time":4308.614698544,"data":"  [S3_1to4.5 | Test 1:8  ] BACC=75.13% AUROC=0.8629 AUPRC=0.4470 MCC=0.4144 Kappa=0.3998 SN=62.32% SP=87.94% F1=0.4816\n"}
+,{"stream_name":"stdout","time":4308.614702399,"data":"  [S3_1to4.5 | Test 1:30 ] BACC=75.20% AUROC=0.8630 AUPRC=0.1856 MCC=0.2595 F1=0.2386\n"}
+,{"stream_name":"stdout","time":4308.71858985,"data":"\n"}
+,{"stream_name":"stdout","time":4308.71861858,"data":"=== KMAL EXTERNAL BENCHMARK COMPLETE in 70.22 min ===\n"}
+,{"stream_name":"stdout","time":4308.920967637,"data":"\n"}
+,{"stream_name":"stdout","time":4308.92099903,"data":"=== KMAL EXTERNAL BENCHMARK COMPLETE in 70.22 min ===\n"}
+,{"stream_name":"stderr","time":4314.319068042,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4314.319115435,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4314.506940742,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4314.506980011,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4315.278859019,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":4315.37757326,"data":"[NbConvertApp] Writing 261925 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":4318.084530484,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4318.876771712,"data":"[NbConvertApp] Writing 739477 bytes to __results__.html\n"}
+]

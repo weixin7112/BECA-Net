@@ -1,0 +1,240 @@
+[{"stream_name":"stderr","time":6.735529878,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":6.7355901540000005,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":7.649979776,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.6500227039999995,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.650028613,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.650032946,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.250883786,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.250930238,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.250936252,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.250940795,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":15.538006705,"data":"Python: 3.13.16 | PyTorch: 2.11.0+cu130 | GPUs: 2\n"}
+,{"stream_name":"stdout","time":29.602276688,"data":"Dependencies OK.\n"}
+,{"stream_name":"stdout","time":29.676452643,"data":"Wrote model_v9.py\n"}
+,{"stream_name":"stdout","time":29.676479741,"data":"Wrote cache_v9.py\n"}
+,{"stream_name":"stdout","time":29.676486179,"data":"Wrote decision_v9.py\n"}
+,{"stream_name":"stdout","time":29.676489933,"data":"Wrote compare_v9.py\n"}
+,{"stream_name":"stdout","time":29.676495394,"data":"Wrote run_v10_bioclean.py\n"}
+,{"stream_name":"stdout","time":29.676498913,"data":"Wrote run_phos_external.py\n"}
+,{"stream_name":"stdout","time":29.820702916,"data":"Verified S/T Phos payload SHA-256: c74c5517ab3d3fb2 | bytes: 430980\n"}
+,{"stream_name":"stderr","time":30.862375518,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":30.862412872,"data":"\n"}
+,{"stream_name":"stderr","time":30.862418298,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":87.127976475,"data":"Downloaded ESM-2 3B cleanly to: /tmp/hf_cache/hub/models--facebook--esm2_t36_3B_UR50D/snapshots/476b639933c8baad5ad09a60ac1a87f987b656fc\n"}
+,{"stream_name":"stdout","time":101.038204274,"data":"=== PHASE 1: Dual-GPU Frozen ESM-2 3B Encoding (Train 8,616 + Test 2,158) ===\n"}
+,{"stream_name":"stdout","time":101.245463387,"data":"=== PHASE 1: Dual-GPU Frozen ESM-2 3B Encoding (Train 8,616 + Test 2,158) ===\n"}
+,{"stream_name":"stdout","time":109.979357222,"data":"\n"}
+,{"stream_name":"stdout","time":110.134453321,"data":"\n"}
+,{"stream_name":"stdout","time":110.200037558,"data":"\n"}
+,{"stream_name":"stdout","time":110.200084459,"data":"\n"}
+,{"stream_name":"stdout","time":118.62817767,"data":"Loading weights:   0%|          | 0/582 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":118.628223161,"data":"Loading weights:   0%|          | 0/582 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":118.837864075,"data":"Loading weights:   0%|          | 0/582 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":118.837905715,"data":"Loading weights:   0%|          | 0/582 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":119.140180264,"data":"Loading weights:   3%|▎         | 16/582 [00:08\u003c05:06,  1.85it/s]\n"}
+,{"stream_name":"stdout","time":119.140825066,"data":"Loading weights:   3%|▎         | 16/582 [00:08\u003c05:00,  1.88it/s]\n"}
+,{"stream_name":"stdout","time":119.343252483,"data":"Loading weights:   3%|▎         | 16/582 [00:08\u003c05:06,  1.85it/s]\n"}
+,{"stream_name":"stdout","time":119.34329829,"data":"Loading weights:   3%|▎         | 16/582 [00:08\u003c05:00,  1.88it/s]\n"}
+,{"stream_name":"stdout","time":119.850551271,"data":"Loading weights:  97%|█████████▋| 564/582 [00:09\u003c00:00, 85.14it/s]\n"}
+,{"stream_name":"stdout","time":119.850582805,"data":"Loading weights: 100%|██████████| 582/582 [00:09\u003c00:00, 58.94it/s]\n"}
+,{"stream_name":"stdout","time":119.851300902,"data":"Loading weights:  97%|█████████▋| 564/582 [00:09\u003c00:00, 86.53it/s]\n"}
+,{"stream_name":"stdout","time":119.851319123,"data":"Loading weights: 100%|██████████| 582/582 [00:09\u003c00:00, 59.86it/s]\n"}
+,{"stream_name":"stdout","time":119.911629801,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: /tmp/hf_cache/hub/models--facebook--esm2_t36_3B_UR50D/snapshots/476b639933c8baad5ad09a60ac1a87f987b656fc\n"}
+,{"stream_name":"stdout","time":119.911654539,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stdout","time":119.911658659,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stdout","time":119.911662411,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":119.911665922,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":119.911669542,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":119.911673025,"data":"lm_head.decoder.weight    | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":119.911676641,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":119.911680048,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":119.911683572,"data":"\n"}
+,{"stream_name":"stdout","time":119.911687098,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":119.911690741,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: /tmp/hf_cache/hub/models--facebook--esm2_t36_3B_UR50D/snapshots/476b639933c8baad5ad09a60ac1a87f987b656fc\n"}
+,{"stream_name":"stdout","time":119.911694853,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stdout","time":119.911698429,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stdout","time":119.911701959,"data":"lm_head.decoder.weight    | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":119.911705503,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":119.911709095,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":119.911712659,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":119.911716164,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":119.911719596,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":119.911723071,"data":"\n"}
+,{"stream_name":"stdout","time":119.911737859,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":119.911741435,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":119.911882927,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":120.052787435,"data":"Loading weights:  97%|█████████▋| 564/582 [00:09\u003c00:00, 85.14it/s]\n"}
+,{"stream_name":"stdout","time":120.052815139,"data":"Loading weights: 100%|██████████| 582/582 [00:09\u003c00:00, 58.94it/s]\n"}
+,{"stream_name":"stdout","time":120.052820688,"data":"Loading weights:  97%|█████████▋| 564/582 [00:09\u003c00:00, 86.53it/s]\n"}
+,{"stream_name":"stdout","time":120.052825785,"data":"Loading weights: 100%|██████████| 582/582 [00:09\u003c00:00, 59.86it/s]\n"}
+,{"stream_name":"stdout","time":120.05283398,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: /tmp/hf_cache/hub/models--facebook--esm2_t36_3B_UR50D/snapshots/476b639933c8baad5ad09a60ac1a87f987b656fc\n"}
+,{"stream_name":"stdout","time":120.052839005,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stdout","time":120.052844095,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stdout","time":120.052849177,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":120.052854466,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":120.052859549,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":120.052864629,"data":"lm_head.decoder.weight    | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":120.052869687,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":120.05287345,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":120.05287847,"data":"\n"}
+,{"stream_name":"stdout","time":120.052881969,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":120.05288711,"data":"[transformers] \u001b[1mEsmModel LOAD REPORT\u001b[0m from: /tmp/hf_cache/hub/models--facebook--esm2_t36_3B_UR50D/snapshots/476b639933c8baad5ad09a60ac1a87f987b656fc\n"}
+,{"stream_name":"stdout","time":120.052892155,"data":"Key                       | Status     |  | \n"}
+,{"stream_name":"stdout","time":120.052897208,"data":"--------------------------+------------+--+-\n"}
+,{"stream_name":"stdout","time":120.05290092,"data":"lm_head.decoder.weight    | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":120.052905986,"data":"lm_head.layer_norm.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":120.052909788,"data":"lm_head.dense.bias        | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":120.052914725,"data":"lm_head.dense.weight      | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":120.052918425,"data":"lm_head.bias              | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":120.052931899,"data":"lm_head.layer_norm.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stdout","time":120.052937117,"data":"\n"}
+,{"stream_name":"stdout","time":120.052942164,"data":"Notes:\n"}
+,{"stream_name":"stdout","time":120.052945872,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":120.05295085,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":152.005238641,"data":"[ESM-2 3B | test] Encoded N=2158 33-aa windows in 43.1s\n"}
+,{"stream_name":"stdout","time":152.217160638,"data":"[ESM-2 3B | test] Encoded N=2158 33-aa windows in 43.1s\n"}
+,{"stream_name":"stdout","time":243.148834356,"data":"[ESM-2 3B | train] Encoded N=8616 33-aa windows in 134.4s\n"}
+,{"stream_name":"stdout","time":243.359455969,"data":"[ESM-2 3B | train] Encoded N=8616 33-aa windows in 134.4s\n"}
+,{"stream_name":"stdout","time":244.212649713,"data":"\n"}
+,{"stream_name":"stdout","time":244.212683099,"data":"=== PHASE 2: Dual-GPU 5-Fold Stratified CV Training (Fixed tau=0.50) ===\n"}
+,{"stream_name":"stdout","time":244.426353272,"data":"\n"}
+,{"stream_name":"stdout","time":244.426392575,"data":"=== PHASE 2: Dual-GPU 5-Fold Stratified CV Training (Fixed tau=0.50) ===\n"}
+,{"stream_name":"stdout","time":398.560457868,"data":"[Phos S/T | Fold 1 | ep=5] Val ACC=0.8602 MCC=0.7235 AUROC=0.9314 AUPRC=0.9250 (2.44m)\n"}
+,{"stream_name":"stdout","time":398.771870605,"data":"[Phos S/T | Fold 1 | ep=5] Val ACC=0.8602 MCC=0.7235 AUROC=0.9314 AUPRC=0.9250 (2.44m)\n"}
+,{"stream_name":"stdout","time":400.231023141,"data":"[Phos S/T | Fold 2 | ep=4] Val ACC=0.8537 MCC=0.7090 AUROC=0.9277 AUPRC=0.9199 (2.46m)\n"}
+,{"stream_name":"stdout","time":400.433771684,"data":"[Phos S/T | Fold 2 | ep=4] Val ACC=0.8537 MCC=0.7090 AUROC=0.9277 AUPRC=0.9199 (2.46m)\n"}
+,{"stream_name":"stdout","time":540.885818528,"data":"[Phos S/T | Fold 3 | ep=4] Val ACC=0.8352 MCC=0.6714 AUROC=0.9193 AUPRC=0.9167 (2.37m)\n"}
+,{"stream_name":"stdout","time":541.098314842,"data":"[Phos S/T | Fold 3 | ep=4] Val ACC=0.8352 MCC=0.6714 AUROC=0.9193 AUPRC=0.9167 (2.37m)\n"}
+,{"stream_name":"stdout","time":543.907405625,"data":"[Phos S/T | Fold 4 | ep=5] Val ACC=0.8363 MCC=0.6739 AUROC=0.9185 AUPRC=0.9154 (2.39m)\n"}
+,{"stream_name":"stdout","time":544.110158574,"data":"[Phos S/T | Fold 4 | ep=5] Val ACC=0.8363 MCC=0.6739 AUROC=0.9185 AUPRC=0.9154 (2.39m)\n"}
+,{"stream_name":"stdout","time":671.411473379,"data":"[Phos S/T | Fold 5 | ep=5] Val ACC=0.8456 MCC=0.6918 AUROC=0.9199 AUPRC=0.9157 (2.17m)\n"}
+,{"stream_name":"stdout","time":671.620995726,"data":"[Phos S/T | Fold 5 | ep=5] Val ACC=0.8456 MCC=0.6918 AUROC=0.9199 AUPRC=0.9157 (2.17m)\n"}
+,{"stream_name":"stdout","time":672.942839883,"data":"\n"}
+,{"stream_name":"stdout","time":672.942871232,"data":"=== PHASE 3: Final Independent Test Evaluation ===\n"}
+,{"stream_name":"stdout","time":673.004263238,"data":"\n"}
+,{"stream_name":"stdout","time":673.004292266,"data":"=== FINAL S/T PHOSPHORYLATION SUMMARY (Fixed tau=0.50) ===\n"}
+,{"stream_name":"stdout","time":673.004298406,"data":"{\n"}
+,{"stream_name":"stdout","time":673.004302894,"data":"  \"5Fold_OOF_CV\": {\n"}
+,{"stream_name":"stdout","time":673.00430766,"data":"    \"SN\": 0.8774373259052924,\n"}
+,{"stream_name":"stdout","time":673.004312521,"data":"    \"SP\": 0.8149953574744662,\n"}
+,{"stream_name":"stdout","time":673.004317285,"data":"    \"ACC\": 0.8462163416898792,\n"}
+,{"stream_name":"stdout","time":673.004321891,"data":"    \"MCC\": 0.6937865410021563,\n"}
+,{"stream_name":"stdout","time":673.004326962,"data":"    \"AUROC\": 0.9228758290378117,\n"}
+,{"stream_name":"stdout","time":673.004331783,"data":"    \"AUPRC\": 0.9178149696039841,\n"}
+,{"stream_name":"stdout","time":673.00433633,"data":"    \"F1\": 0.8508722566122678,\n"}
+,{"stream_name":"stdout","time":673.004340778,"data":"    \"TP\": 3780,\n"}
+,{"stream_name":"stdout","time":673.004345372,"data":"    \"FP\": 797,\n"}
+,{"stream_name":"stdout","time":673.004349846,"data":"    \"TN\": 3511,\n"}
+,{"stream_name":"stdout","time":673.004354254,"data":"    \"FN\": 528\n"}
+,{"stream_name":"stdout","time":673.0043718,"data":"  },\n"}
+,{"stream_name":"stdout","time":673.004375747,"data":"  \"Independent_Test_ST_All (N=2158)\": {\n"}
+,{"stream_name":"stdout","time":673.00437964,"data":"    \"SN\": 0.8665430954587581,\n"}
+,{"stream_name":"stdout","time":673.00438372,"data":"    \"SP\": 0.8137164040778498,\n"}
+,{"stream_name":"stdout","time":673.004387258,"data":"    \"ACC\": 0.840129749768304,\n"}
+,{"stream_name":"stdout","time":673.004391187,"data":"    \"MCC\": 0.6812106770665252,\n"}
+,{"stream_name":"stdout","time":673.004395389,"data":"    \"AUROC\": 0.9257207055927423,\n"}
+,{"stream_name":"stdout","time":673.00439934,"data":"    \"AUPRC\": 0.924534554094899,\n"}
+,{"stream_name":"stdout","time":673.004403048,"data":"    \"F1\": 0.8442437923250563,\n"}
+,{"stream_name":"stdout","time":673.004406778,"data":"    \"TP\": 935,\n"}
+,{"stream_name":"stdout","time":673.004410847,"data":"    \"FP\": 201,\n"}
+,{"stream_name":"stdout","time":673.004414602,"data":"    \"TN\": 878,\n"}
+,{"stream_name":"stdout","time":673.004418162,"data":"    \"FN\": 144\n"}
+,{"stream_name":"stdout","time":673.004421817,"data":"  },\n"}
+,{"stream_name":"stdout","time":673.004425146,"data":"  \"Independent_Test_Serine_Only (N=1948)\": {\n"}
+,{"stream_name":"stdout","time":673.004429224,"data":"    \"SN\": 0.864476386036961,\n"}
+,{"stream_name":"stdout","time":673.004433565,"data":"    \"SP\": 0.8193018480492813,\n"}
+,{"stream_name":"stdout","time":673.004436923,"data":"    \"ACC\": 0.8418891170431212,\n"}
+,{"stream_name":"stdout","time":673.00444046,"data":"    \"MCC\": 0.6844770101976163,\n"}
+,{"stream_name":"stdout","time":673.004444329,"data":"    \"AUROC\": 0.9260137286070271,\n"}
+,{"stream_name":"stdout","time":673.004448235,"data":"    \"AUPRC\": 0.9254343832817095,\n"}
+,{"stream_name":"stdout","time":673.004451738,"data":"    \"F1\": 0.8453815261044177,\n"}
+,{"stream_name":"stdout","time":673.004455377,"data":"    \"TP\": 842,\n"}
+,{"stream_name":"stdout","time":673.004459302,"data":"    \"FP\": 176,\n"}
+,{"stream_name":"stdout","time":673.004463161,"data":"    \"TN\": 798,\n"}
+,{"stream_name":"stdout","time":673.004467889,"data":"    \"FN\": 132\n"}
+,{"stream_name":"stdout","time":673.004471734,"data":"  },\n"}
+,{"stream_name":"stdout","time":673.004475375,"data":"  \"Independent_Test_Threonine_Only (N=210)\": {\n"}
+,{"stream_name":"stdout","time":673.004478917,"data":"    \"SN\": 0.8857142857142857,\n"}
+,{"stream_name":"stdout","time":673.004483186,"data":"    \"SP\": 0.7619047619047619,\n"}
+,{"stream_name":"stdout","time":673.004487676,"data":"    \"ACC\": 0.8238095238095238,\n"}
+,{"stream_name":"stdout","time":673.004491234,"data":"    \"MCC\": 0.652640461959407,\n"}
+,{"stream_name":"stdout","time":673.004495571,"data":"    \"AUROC\": 0.9234467120181405,\n"}
+,{"stream_name":"stdout","time":673.004499535,"data":"    \"AUPRC\": 0.9168476963380476,\n"}
+,{"stream_name":"stdout","time":673.004503259,"data":"    \"F1\": 0.8340807174887892,\n"}
+,{"stream_name":"stdout","time":673.004506902,"data":"    \"TP\": 93,\n"}
+,{"stream_name":"stdout","time":673.004510829,"data":"    \"FP\": 25,\n"}
+,{"stream_name":"stdout","time":673.004514922,"data":"    \"TN\": 80,\n"}
+,{"stream_name":"stdout","time":673.004519073,"data":"    \"FN\": 12\n"}
+,{"stream_name":"stdout","time":673.004523334,"data":"  }\n"}
+,{"stream_name":"stdout","time":673.004527179,"data":"}\n"}
+,{"stream_name":"stdout","time":673.029769484,"data":"\n"}
+,{"stream_name":"stdout","time":673.029788114,"data":"=== S/T PHOSPHORYLATION BENCHMARK COMPLETE in 9.53 min ===\n"}
+,{"stream_name":"stdout","time":673.145815219,"data":"\n"}
+,{"stream_name":"stdout","time":673.145852844,"data":"=== PHASE 3: Final Independent Test Evaluation ===\n"}
+,{"stream_name":"stdout","time":673.145856323,"data":"\n"}
+,{"stream_name":"stdout","time":673.145858606,"data":"=== FINAL S/T PHOSPHORYLATION SUMMARY (Fixed tau=0.50) ===\n"}
+,{"stream_name":"stdout","time":673.145861141,"data":"{\n"}
+,{"stream_name":"stdout","time":673.145863326,"data":"  \"5Fold_OOF_CV\": {\n"}
+,{"stream_name":"stdout","time":673.145865652,"data":"    \"SN\": 0.8774373259052924,\n"}
+,{"stream_name":"stdout","time":673.145867947,"data":"    \"SP\": 0.8149953574744662,\n"}
+,{"stream_name":"stdout","time":673.145870244,"data":"    \"ACC\": 0.8462163416898792,\n"}
+,{"stream_name":"stdout","time":673.145873443,"data":"    \"MCC\": 0.6937865410021563,\n"}
+,{"stream_name":"stdout","time":673.145889141,"data":"    \"AUROC\": 0.9228758290378117,\n"}
+,{"stream_name":"stdout","time":673.14589305,"data":"    \"AUPRC\": 0.9178149696039841,\n"}
+,{"stream_name":"stdout","time":673.145896991,"data":"    \"F1\": 0.8508722566122678,\n"}
+,{"stream_name":"stdout","time":673.145900723,"data":"    \"TP\": 3780,\n"}
+,{"stream_name":"stdout","time":673.14590461,"data":"    \"FP\": 797,\n"}
+,{"stream_name":"stdout","time":673.145908297,"data":"    \"TN\": 3511,\n"}
+,{"stream_name":"stdout","time":673.145912309,"data":"    \"FN\": 528\n"}
+,{"stream_name":"stdout","time":673.145915618,"data":"  },\n"}
+,{"stream_name":"stdout","time":673.145918933,"data":"  \"Independent_Test_ST_All (N=2158)\": {\n"}
+,{"stream_name":"stdout","time":673.145922275,"data":"    \"SN\": 0.8665430954587581,\n"}
+,{"stream_name":"stdout","time":673.145925704,"data":"    \"SP\": 0.8137164040778498,\n"}
+,{"stream_name":"stdout","time":673.145928971,"data":"    \"ACC\": 0.840129749768304,\n"}
+,{"stream_name":"stdout","time":673.145932366,"data":"    \"MCC\": 0.6812106770665252,\n"}
+,{"stream_name":"stdout","time":673.145943576,"data":"    \"AUROC\": 0.9257207055927423,\n"}
+,{"stream_name":"stdout","time":673.145946953,"data":"    \"AUPRC\": 0.924534554094899,\n"}
+,{"stream_name":"stdout","time":673.145950323,"data":"    \"F1\": 0.8442437923250563,\n"}
+,{"stream_name":"stdout","time":673.145953739,"data":"    \"TP\": 935,\n"}
+,{"stream_name":"stdout","time":673.145961906,"data":"    \"FP\": 201,\n"}
+,{"stream_name":"stdout","time":673.145964781,"data":"    \"TN\": 878,\n"}
+,{"stream_name":"stdout","time":673.145966965,"data":"    \"FN\": 144\n"}
+,{"stream_name":"stdout","time":673.145969124,"data":"  },\n"}
+,{"stream_name":"stdout","time":673.145971334,"data":"  \"Independent_Test_Serine_Only (N=1948)\": {\n"}
+,{"stream_name":"stdout","time":673.145974434,"data":"    \"SN\": 0.864476386036961,\n"}
+,{"stream_name":"stdout","time":673.145988865,"data":"    \"SP\": 0.8193018480492813,\n"}
+,{"stream_name":"stdout","time":673.145992771,"data":"    \"ACC\": 0.8418891170431212,\n"}
+,{"stream_name":"stdout","time":673.145996616,"data":"    \"MCC\": 0.6844770101976163,\n"}
+,{"stream_name":"stdout","time":673.146000231,"data":"    \"AUROC\": 0.9260137286070271,\n"}
+,{"stream_name":"stdout","time":673.146004263,"data":"    \"AUPRC\": 0.9254343832817095,\n"}
+,{"stream_name":"stdout","time":673.146008031,"data":"    \"F1\": 0.8453815261044177,\n"}
+,{"stream_name":"stdout","time":673.146011231,"data":"    \"TP\": 842,\n"}
+,{"stream_name":"stdout","time":673.146014436,"data":"    \"FP\": 176,\n"}
+,{"stream_name":"stdout","time":673.146017586,"data":"    \"TN\": 798,\n"}
+,{"stream_name":"stdout","time":673.146020775,"data":"    \"FN\": 132\n"}
+,{"stream_name":"stdout","time":673.146049651,"data":"  },\n"}
+,{"stream_name":"stdout","time":673.146052844,"data":"  \"Independent_Test_Threonine_Only (N=210)\": {\n"}
+,{"stream_name":"stdout","time":673.146056581,"data":"    \"SN\": 0.8857142857142857,\n"}
+,{"stream_name":"stdout","time":673.146060003,"data":"    \"SP\": 0.7619047619047619,\n"}
+,{"stream_name":"stdout","time":673.146069513,"data":"    \"ACC\": 0.8238095238095238,\n"}
+,{"stream_name":"stdout","time":673.146072703,"data":"    \"MCC\": 0.652640461959407,\n"}
+,{"stream_name":"stdout","time":673.146087141,"data":"    \"AUROC\": 0.9234467120181405,\n"}
+,{"stream_name":"stdout","time":673.146091147,"data":"    \"AUPRC\": 0.9168476963380476,\n"}
+,{"stream_name":"stdout","time":673.146094978,"data":"    \"F1\": 0.8340807174887892,\n"}
+,{"stream_name":"stdout","time":673.146098751,"data":"    \"TP\": 93,\n"}
+,{"stream_name":"stdout","time":673.146102535,"data":"    \"FP\": 25,\n"}
+,{"stream_name":"stdout","time":673.146105828,"data":"    \"TN\": 80,\n"}
+,{"stream_name":"stdout","time":673.146109027,"data":"    \"FN\": 12\n"}
+,{"stream_name":"stdout","time":673.146112711,"data":"  }\n"}
+,{"stream_name":"stdout","time":673.146130594,"data":"}\n"}
+,{"stream_name":"stdout","time":673.146134045,"data":"\n"}
+,{"stream_name":"stdout","time":673.146137226,"data":"=== S/T PHOSPHORYLATION BENCHMARK COMPLETE in 9.53 min ===\n"}
+,{"stream_name":"stderr","time":677.34128335,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":677.341326129,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":677.502384866,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":677.502413947,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":678.276653957,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":678.367035131,"data":"[NbConvertApp] Writing 501892 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":680.850239842,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":681.4469488,"data":"[NbConvertApp] Writing 956245 bytes to __results__.html\n"}
+]
